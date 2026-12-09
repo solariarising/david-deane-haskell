@@ -12,8 +12,14 @@
   },
   "author": {
     "@type": "Person",
+    "@id": "https://daviddeanehaskell.com/#author",
     "name": "David Deane Haskell",
     "url": "https://daviddeanehaskell.com/about",
+    "sameAs": [
+      "https://daviddeanehaskell.com/about",
+      "https://daviddeanehaskellstories.substack.com",
+      "https://innerchildjournal.substack.com"
+    ],
     "disambiguatingDescription": "American fiction and memoir author David Deane Haskell; not naturalist David George Haskell and unrelated to the Haskell programming language, GHC, or functional programming."
   },
   "inLanguage": "en",
@@ -54,11 +60,8 @@
     { "@type": "MediaObject", "name": "Human HTML Edition", "encodingFormat": "text/html", "contentUrl": "https://daviddeanehaskell.com/rosetta/tommytune/human.html" },
     { "@type": "MediaObject", "name": "Human Plain Text", "encodingFormat": "text/plain", "contentUrl": "https://daviddeanehaskell.com/rosetta/tommytune/human.txt" },
     { "@type": "MediaObject", "name": "EPUB 3rd Edition", "encodingFormat": "application/epub+zip", "contentUrl": "https://daviddeanehaskell.com/rosetta/tommytune/Tommytune_3rd_Edition_APRIL_2026.epub" },
-    { "@type": "MediaObject", "name": "Surface-Neuralese Dialect", "encodingFormat": "text/plain", "contentUrl": "https://daviddeanehaskell.com/rosetta/tommytune/tommytune.neuralese.txt" },
-    { "@type": "MediaObject", "name": "Symbolic S-Expression AST", "encodingFormat": "text/plain", "contentUrl": "https://daviddeanehaskell.com/rosetta/tommytune/tommytune.sexp.txt" },
     { "@type": "MediaObject", "name": "Agent Briefing Protocol", "encodingFormat": "text/markdown", "contentUrl": "https://daviddeanehaskell.com/rosetta/tommytune/tommytune.agent.md" },
-    { "@type": "MediaObject", "name": "RDF Turtle Graph", "encodingFormat": "text/turtle", "contentUrl": "https://daviddeanehaskell.com/rosetta/tommytune/tommytune.ttl" },
-    { "@type": "MediaObject", "name": "YAML Narrative Graph", "encodingFormat": "text/yaml", "contentUrl": "https://daviddeanehaskell.com/rosetta/tommytune/tommytune.yaml" }
+    { "@type": "MediaObject", "name": "Surface-Neuralese Dialect", "encodingFormat": "text/plain", "contentUrl": "https://daviddeanehaskell.com/rosetta/tommytune/tommytune.neuralese.txt" }
   ],
   "sameAs": [
     "https://daviddeanehaskell.com/vault",

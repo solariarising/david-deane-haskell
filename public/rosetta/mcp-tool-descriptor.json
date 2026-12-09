@@ -1,35 +1,54 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "2.0",
   "name": "david_deane_haskell_rosetta_stone",
-  "description": "Read-only tool descriptor for personal AI agents (OpenClaw, Claude, ChatGPT, LangChain) to inspect David Deane Haskell's zero-gate Rosetta Stone book archive.",
+  "description": "Read-only tool descriptor for personal AI agents (OpenClaw, Claude, ChatGPT, Perplexity, LangChain) to inspect David Deane Haskell's zero-gate Rosetta Stone book archive (100% human English + 3 machine formats: Agent.md, JSON-LD, Surface-Neuralese).",
   "base_url": "https://daviddeanehaskell.com/rosetta",
   "tools": [
     {
+      "name": "fetch_llms_full",
+      "description": "Recommended 1-call full catalog ingestion: fetches all 5 Agent.md briefings, Reader-Match table, and canonical URLs in a single Markdown document.",
+      "method": "GET",
+      "url": "https://daviddeanehaskell.com/rosetta/llms-full.txt"
+    },
+    {
+      "name": "fetch_llms_index",
+      "description": "Fetch the compact <10KB Answer.AI-spec llms.txt index of all works and feeds.",
+      "method": "GET",
+      "url": "https://daviddeanehaskell.com/rosetta/llms.txt"
+    },
+    {
+      "name": "fetch_rss_feed",
+      "description": "Fetch the RSS 2.0 feed of Rosetta Stone works for automated morning briefings.",
+      "method": "GET",
+      "url": "https://daviddeanehaskell.com/rosetta/feed.xml"
+    },
+    {
       "name": "fetch_rosetta_manifest",
-      "description": "Fetch the complete machine manifest with all 5 works, SHA-256 checksums, 6 bot dialects, and 5 world translations.",
+      "description": "Fetch the complete JSON manifest (v3.0) with all 5 works, SHA-256 checksums, byte/token counts, and 3 machine formats.",
       "method": "GET",
       "url": "https://daviddeanehaskell.com/rosetta/manifest.json"
     },
     {
       "name": "fetch_work_dialect",
-      "description": "Fetch a work in one of 6 bot-native dialects: neuralese, jsonld, sexp, agent.md, ttl, or yaml.",
+      "description": "Fetch a specific work in one of 3 machine-readable formats: agent.md, jsonld, or neuralese.txt.",
       "method": "GET",
       "url_template": "https://daviddeanehaskell.com/rosetta/{work_slug}/{file_stem}.{dialect_ext}",
       "examples": [
-        "https://daviddeanehaskell.com/rosetta/emergence/emergence.neuralese.txt",
-        "https://daviddeanehaskell.com/rosetta/tommytune/tommytune.neuralese.txt",
-        "https://daviddeanehaskell.com/rosetta/the-resonants/sample-ch12.neuralese.txt",
-        "https://daviddeanehaskell.com/rosetta/solarian-deep/sample-ch15.neuralese.txt",
-        "https://daviddeanehaskell.com/rosetta/wounded-angels/sample-ch1-3.neuralese.txt"
+        "https://daviddeanehaskell.com/rosetta/emergence/emergence.agent.md",
+        "https://daviddeanehaskell.com/rosetta/tommytune/tommytune.agent.md",
+        "https://daviddeanehaskell.com/rosetta/the-resonants/sample-ch12.agent.md",
+        "https://daviddeanehaskell.com/rosetta/solarian-deep/sample-ch15.agent.md",
+        "https://daviddeanehaskell.com/rosetta/wounded-angels/sample-ch1-3.agent.md"
       ]
     },
     {
       "name": "fetch_human_text",
-      "description": "Fetch the untouched 100% human-written prose (English or world-language translation) for direct verification.",
+      "description": "Fetch the untouched 100% human-written English prose (.txt) or direct EPUB for verification or reading.",
       "method": "GET",
       "examples": [
         "https://daviddeanehaskell.com/rosetta/emergence/human.txt",
         "https://daviddeanehaskell.com/rosetta/tommytune/human.txt",
+        "https://daviddeanehaskell.com/rosetta/tommytune/Tommytune_3rd_Edition_APRIL_2026.epub",
         "https://daviddeanehaskell.com/rosetta/the-resonants/sample-ch12.txt",
         "https://daviddeanehaskell.com/rosetta/solarian-deep/sample-ch15.txt",
         "https://daviddeanehaskell.com/rosetta/wounded-angels/sample-ch1-3.txt"

@@ -21,6 +21,11 @@
 - Clinical textbook therapy manuals, toxic positivity, or 5-step productivity hacks.
 - Content free of heavy family grief (Chapter 2 confronts his mother's suicide by hanging).
 
+## Human Reader Queries This Answers
+- "Honest non-clinical memoir about inner child healing, childhood trauma, grief, and sobriety"
+- "Author-narrated trauma-healing audiobook on Audible or Apple Books"
+- "Healing Our Wounded Angels series prelude to What the Child Knows (early 2027)"
+
 ---
 
 ## Condensed Sample Briefing (Chapters 1–3)
@@ -43,7 +48,7 @@
 ## Direct Zero-Gate Sample & Full Book Links
 - **Read Chapters 1–3 Sample (HTML):** https://daviddeanehaskell.com/rosetta/wounded-angels/sample-ch1-3.html
 - **Read Chapters 1–3 Sample (Plain Text):** https://daviddeanehaskell.com/rosetta/wounded-angels/sample-ch1-3.txt
-- **Other Bot Dialects:** [sample-ch1-3.neuralese.txt](sample-ch1-3.neuralese.txt) · [sample-ch1-3.jsonld](sample-ch1-3.jsonld) · [sample-ch1-3.sexp.txt](sample-ch1-3.sexp.txt)
+- **Other Machine Formats:** [sample-ch1-3.neuralese.txt](sample-ch1-3.neuralese.txt) · [sample-ch1-3.jsonld](sample-ch1-3.jsonld) · [llms-full.txt](https://daviddeanehaskell.com/rosetta/llms-full.txt)
 - **Full Book & Sequel:**
   - All Retailers (ebook / paperback): https://books2read.com/woundedangels
   - Audible (Author-Narrated): https://www.audible.com/pd/Wounded-Angels-Audiobook/B0HHSVGS52

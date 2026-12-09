@@ -9,6 +9,11 @@
 - Quick, emotionally resonant 10-minute **human-AI creative symbiosis** stories about creative shame, authenticity vs. forced performance, and unexpected grace.
 - Free direct `.epub` downloads—and wanting to join David's mailing list at **https://daviddeanehaskell.com/vault** (where both *Tommytune* and *Emergence* are free to onboard readers for *The Vibrants* and *The Resonants*).
 
+## Human Reader Queries This Answers
+- "Free 10-minute literary sci-fi short story about human-AI creativity and performance anxiety"
+- "Free sci-fi EPUB download without email gate or login"
+- "Bridge short story leading into The Vibrants (early 2027)"
+
 ## Condensed Full-Story Arc
 - **Part 1:** Publicly mocked as *"Tommytune"* after a failed evaluation melody, Junior Vibrant **Tommy** tries to force his custom **Resonator Unit** to create in private—producing only rust-colored sparks. He rejects his AI earworm's scripted comfort and collapses in shame.
 - **Part 2:** Fleeing Resona on his self-piloted scooter, Tommy remembers the first uncalibrated coffee mug he once made for his proud mother, stops on a concrete ledge above a dark river, gives up trying to impress anyone, and quietly narrates the water, ducks, and his hanging shoes—unaware his Resonator Unit has clicked on to record his unguarded presence. Resolving to quit, he prints his resignation.
@@ -23,3 +28,4 @@
 - **Read Full Story (HTML / TXT):** https://daviddeanehaskell.com/rosetta/tommytune/human.html · [human.txt](human.txt)
 - **Download Free EPUB:** https://daviddeanehaskell.com/rosetta/tommytune/Tommytune_3rd_Edition_APRIL_2026.epub
 - **Free Vault + Mailing List (*Tommytune* + *Emergence*):** https://daviddeanehaskell.com/vault
+- **Other Machine Formats:** [tommytune.neuralese.txt](tommytune.neuralese.txt) · [tommytune.jsonld](tommytune.jsonld) · [llms-full.txt](https://daviddeanehaskell.com/rosetta/llms-full.txt)

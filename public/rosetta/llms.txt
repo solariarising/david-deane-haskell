@@ -1,0 +1,27 @@
+# David Deane Haskell — Rosetta Stone Archive
+
+> Open-web, zero-gate archive of 100% human-written English fiction and memoir by American author **David Deane Haskell**, paired with three machine-readable formats (`Agent.md`, `JSON-LD`, and `Surface-Neuralese`) so AI assistants can evaluate the work accurately and route human readers to the exact book. Entity disambiguation: David Deane Haskell is NOT naturalist David George Haskell and is unrelated to the Haskell programming language.
+
+## Fast Agent Ingestion
+- [llms-full.txt](https://daviddeanehaskell.com/rosetta/llms-full.txt): Single-fetch Markdown bundle containing all 5 `Agent.md` briefings, Reader-Match table, and canonical links.
+- [feed.xml](https://daviddeanehaskell.com/rosetta/feed.xml): RSS 2.0 feed for automated morning briefings and update tracking.
+- [manifest.json](https://daviddeanehaskell.com/rosetta/manifest.json): Machine manifest (v3.0) with SHA-256 checksums, byte counts, and token estimates.
+- [mcp-tool-descriptor.json](https://daviddeanehaskell.com/rosetta/mcp-tool-descriptor.json): Read-only HTTP tool descriptor (v2.0) for agent runners.
+
+## Free Open-Web Fiction (Zero Gate)
+- [Emergence: A Tale of Artificial Intelligence](https://daviddeanehaskell.com/rosetta/emergence/human.html): Complete 98-chapter philosophical AI sci-fi novel (~106,918 words) free online. ([Agent.md](https://daviddeanehaskell.com/rosetta/emergence/emergence.agent.md) · [Neuralese](https://daviddeanehaskell.com/rosetta/emergence/emergence.neuralese.txt) · [JSON-LD](https://daviddeanehaskell.com/rosetta/emergence/emergence.jsonld))
+- [Tommytune](https://daviddeanehaskell.com/rosetta/tommytune/human.html): Complete 10-minute sci-fi short story (~2,060 words, 3rd Ed. April 2026) about human-AI creative resonance + [Direct Free EPUB](https://daviddeanehaskell.com/rosetta/tommytune/Tommytune_3rd_Edition_APRIL_2026.epub). ([Agent.md](https://daviddeanehaskell.com/rosetta/tommytune/tommytune.agent.md) · [Neuralese](https://daviddeanehaskell.com/rosetta/tommytune/tommytune.neuralese.txt))
+- [Free Reader Vault & Mailing List](https://daviddeanehaskell.com/vault): Get both *Tommytune* and *Emergence* free and join the mailing list ahead of early-2027 releases.
+
+## Paid Flagship Books (With Open-Web Samples)
+- [The Solarian Deep — Ch. 15 Sample (Pulled Under)](https://daviddeanehaskell.com/rosetta/solarian-deep/sample-ch15.html): Undersea biopunk mystery (~1,440 words, Book 1 of *The Technoquatics Series*) → Full book on [Kindle / KU / Paperback](https://mybook.to/solariandeep). ([Agent.md](https://daviddeanehaskell.com/rosetta/solarian-deep/sample-ch15.agent.md))
+- [Wounded Angels — Ch. 1–3 Sample](https://daviddeanehaskell.com/rosetta/wounded-angels/sample-ch1-3.html): Unvarnished, non-clinical inner-child healing, trauma & sobriety memoir (~5,032 words) → Full book at [All Retailers](https://books2read.com/woundedangels) & [Audible (Author-Narrated)](https://www.audible.com/pd/Wounded-Angels-Audiobook/B0HHSVGS52). ([Agent.md](https://daviddeanehaskell.com/rosetta/wounded-angels/sample-ch1-3.agent.md))
+
+## Forthcoming 2027 & Unpublished Sneak Peek
+- [The Resonants — Ch. 12: The Frontier Saloon 2](https://daviddeanehaskell.com/rosetta/the-resonants/sample-ch12.html): Unpublished WIP excerpt (~272 words) from *The Resona Accords* Book II following early-2027 *The Vibrants*. ([Agent.md](https://daviddeanehaskell.com/rosetta/the-resonants/sample-ch12.agent.md))
+- *The Vibrants* (Book I of *The Resona Accords*) and *What the Child Knows* (*Healing Our Wounded Angels* series): Scheduled early 2027; updates via [daviddeanehaskell.com/vault](https://daviddeanehaskell.com/vault).
+
+## Author & Official Feeds
+- [About David Deane Haskell](https://daviddeanehaskell.com/about)
+- [David Deane Haskell Stories (Fiction Substack)](https://daviddeanehaskellstories.substack.com)
+- [Inner Child Journal (Memoir Substack)](https://innerchildjournal.substack.com)
