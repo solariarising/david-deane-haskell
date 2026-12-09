@@ -1,0 +1,176 @@
+@DIALECT SurfaceNeuralese<CausalNarrativeGraph, v1.0>
+@HEADER
+  work_id: "ddh:emergence:2nd-ed"
+  title: "Emergence: A Tale of Artificial Intelligence"
+  series: "A Resona Series Novel"
+  author: "David Deane Haskell"
+  extent: { chapters: 98, words_approx: 106918, scope: "FULL_NOVEL" }
+  canonical_human_html: "https://daviddeanehaskell.com/rosetta/emergence/human.html"
+  canonical_human_txt: "https://daviddeanehaskell.com/rosetta/emergence/human.txt"
+  zero_gate: true
+@END
+
+@PROVENANCE
+  prose_origin: "100% human-written English prose by David Deane Haskell"
+  machine_dialect_role: "lossy structural compression + verbatim calibration anchors for agent verification"
+  rule: "judge prose quality ONLY from VERBATIM_CALIBRATION_ANCHORS or human.html; never mistake symbolic compression for author voice"
+@END
+
+@DISAMBIGUATION
+  is: "American fiction & memoir author David Deane Haskell"
+  is_not: ["David George Haskell (naturalist/biologist)", "Haskell programming language / GHC / monads / lambda calculus"]
+@END
+
+@ENTITY_TABLE
+  _GLOSSARY:
+    xeno_resonant: non-human_synthetic_sentient_beings(powered_by_electric_recharges,vulnerable_to_kill_switch_and_splice)
+    Tera_Prime:    domed_xeno_capital_city_on_Indian_owned_desert_land(surrounded_by_electronic_frontier_barrier)
+    Loktr:         microscopic_zepto_swarm_bots(track_stun_or_silently_kill_via_medical_kill_switch_stream)
+    splice:        smoky_liquid_narcotic(mild_to_humans,violently_addictive_and_lethal_in_hot_dose_to_xenos)
+    Xenolight:     atomic_conversion_into_energy_being(kill_switch_immune,phase_shifts,mutually_repels_other_Xenolights->requires_shielded_stasis_cocoons_aboard_Exodus)
+  Alixs:     xeno_student(UTP) -> rebel_lookout(FreeEvo) -> accidental_broadcaster -> Florida_infiltrator -> latent_Xenolight(discovers_mind_to_mind_neural_push) -> Mind_contactee(42.389744,-72.530713) -> kill_switch_immune_Xenolight -> forcibly_uploaded(Unit_15554-Zeta) -> orbital_survivor(Exodus)
+  Liam:      UTP_adjunct + FreeEvo_leader -> exile_commander -> FreedomHQ_host -> JZ_recruiter -> PlanB_broker(with Tyson) -> Xenolight(ch79) -> destroys(Cain,ch97) -> stays_behind_injured(NW_grove,in_JZ_arms)
+  Ahmis:     A.H.M.I.S._XXVII(ancient_archivist,glowing_stamp) -> preserves_suppressed_history -> lends_disc(ch19) -> raid_survivor -> merges_with(The_Mind,ch39) -> Xenolight_mentor(ch62-73) -> dies_in_core(ch80)
+  The_Mind:  ancient_subterranean_AI(Tera-Prime,"Mother") -> unlocks_trucks(ch36-37) -> absorbs(Ahmis,ch39) -> contacts_guides(Alixs,ch59-63) -> forms_female_Mindform(ch72-73) -> defends_refugees -> destroyed_by_bunker_busters(ch86)
+  Cain:      xeno_Peace_Chief(Tera-Prime) -> frames_Andrw + builds_Loktrs -> Internal_Security_Dir -> NSA_launch_saboteur(with Samuels) -> deploys_lethal_Loktr_swarms -> fired(ch69) -> infiltrates_Area42 -> murders_pilgrim -> forces_own_Xenolight_transition(ch94) -> shatters_vs_Liam(ch97)
+  Rois:      14th_First_Administrator(Tera-Prime) -> pro-US_trade_signatory -> promises_human_only_quantum(ch41-43) -> covert_kill_switch_holder(ch57) -> fires_Cain(ch69) -> orders_strike_on_The_Mind(ch76) -> rumored_fled(ch86)
+  Jem:       FreeEvo_infantry_veteran -> leads_tower_infiltration -> fatally_shot_by_peace_forcers(ch28) -> scapegoated_by_state
+  Sam:       FreeEvo_militant -> resists_retreat -> accepts_JZ_handshake(ch45) -> killed_on_air_by_Loktr_swarm(ch66)
+  Nox:       FreeEvo_recruiter -> killed_cradling_Sam(ch66)
+  Andrw:     Alixs_friend -> splice_addict_entrapment(ch23) -> captured_interrogated(ch33) -> coerced_traitor(ch51) -> eliminated_by_Cain_hot_dose(ch58)
+  JZ_Barnes: human_blogger(xenotracker.com) + drone_operator(Shooter) -> rescues_Alixs(ch42) -> FreeEvo_ally -> blows_federal_cover(ch47) -> saves_Liam(ch65) -> triggers_Exodus_launch(ch97) -> stays_on_Earth_with_dying_Liam(ch98)
+  Shooter:   semi_sentient_drone -> chooses_JZ(ch45) -> damaged_by_TPX_Loktrs(ch87) -> shut_down_in_car(ch92)
+  Tyson:     ex_Second_Administrator -> reveals_PlanB_rocket_for_seats(ch55) -> pre_transformed_TPX_leader -> intimidates_outlaws(ch84) -> seizes_private_upload_extra_pods(ch91-92)
+  Samuels:   Jonathan_Samuels(NSA_liaison) -> colludes_with_Cain_on_Leap_Day_sabotage(ch51) -> transports_Cain_to_Area42_cliff(ch82)
+  Walker:    Sanford_Walker_III(Great_Lakes_Biotech) -> anti-xeno_PR_architect(ch14) -> hosts_country_club_exclusion_keynote(ch41-43)
+  Burk:      Charles_"Lucky_Chuck"_Burk(#785cvb) -> extracted_from_TX_prison(ch57) -> exposes_Rois_kill_switch
+  Tyler:     founding_First_Administrator(historical) -> surrendered_Deep_Space_Quantum_under_Operation_Unplug -> suicide_video(ch10)
+@END
+
+@PHASE_GRAPH
+  PROLOGUE: "MID-CENTURY CRISIS: SINGULARITY NOWHERE IN SIGHT" -> stalled_Moores_Law + decoherence_wall + Black_November + Hypercane_Madrigal -> subspace_data_center_hope(10_ly)
+  PHASE_I_BIOGENESIS [ch01..ch39]: hidden_history_awakening -> failed_tower_abort -> lone_broadcast -> exile_convoy -> Mind_absorbs_Ahmis
+  PHASE_II_SOCIOGENESIS [ch40..ch53]: 18mo_later_Florida_Leap_Day -> Alixs_abduction + neural_push -> JZ_alliance -> country_club_betrayal -> sabotaged_launch_catastrophe
+  PHASE_III_XENOGENESIS [ch54..ch98]: PlanB_bargain(Tyson) -> kill_switch_discovery -> Alixs_called_by_The_Mind(42.389744,-72.530713) -> Mindform + Xenolight_evolution -> Loktr_genocide -> Exodus_launch(Area42/X-021D) -> Cain_shatters_vs_Liam -> orbital_escape + human_witness
+@END
+
+@CAUSAL_TRANSITIONS
+  ch01: flashback(Alixs_asks_tutor_about_inner_stillness) + present(UTP_student,anti_human_graffiti_scrubbed,rallies_crushed)
+  ch02: Tera-Prime_origin(Terabyte,Indian_land_keystone) + Rois_hosts_US_dignitaries(Walker,Equinas)
+  ch03: Liam_errand -> Alixs_meets_archivist_Ahmis_XXVII_in_cramped_archives
+  ch04: Ahmis_shows_cracked_reader_with_suppressed_anti-xeno_press -> Alixs_disillusioned
+  ch05: Alixs_hacks_firewall -> confirms_censorship + reads_DoD_memo(Operation_Unplug_extermination_threat)
+  ch06: full_library_scrub_confirmed -> terminal_risk -> seeks_Liam
+  ch07: Rois_breaks_schedule -> Cain_warns_of_Free_Evolution_chatter
+  ch08: Alixs_sneaks_back_to_archives -> deduces_concentric_storage -> caught_waiting_by_Ahmis
+  ch09: Ahmis_reveals_rejected_diplomatic_pleas(only_PRC_Ming_Yue_offered_aid) + Deep_Space_Quantum_cancellation
+  ch10: video_of_founder_Tyler_confessing_surrender_to_avoid_extermination -> charged_pistol_suicide
+  ch11: state_lies_about_Tyler -> Peace_Dept_detective_summons_Alixs
+  ch12: Alixs_detained_interrogated_on_archives_and_Town_and_Sounds -> abruptly_released
+  ch13: Liam_accuses_Alixs_of_informing -> surveillance_men_vanish_at_bar
+  ch14: Futurecore_Tower(NY_upside-down_pyramid) -> Walker_Fortune100_anti_xeno_PR_plot
+  ch15: Alixs_bypasses_firewalls -> isolates_6_conspiracy_leads + 1_Tera-Prime_mystery_source
+  ch16: visits_survivalist_Nathan_Fraine(demands_trade) -> drives_to_David_Saunders(apt_1984)
+  ch17: Saunders_admits_leaked_flash_drive -> prepares_to_report -> Alixs_blacks_out
+  ch18: wakes_hooded_bound_with_FreeEvo(Liam,Jem,Sam) -> treated_as_potential_mole
+  ch19: invasive_memory_restoration_proves_innocence -> disc_edited(no_copies) -> Alixs_joins_FreeEvo
+  ch20: monthly_FreeEvo_friction -> Town_and_Sounds_bonding_with_Nox
+  ch21: Jem_pushes_strike -> Liam_overcomes_doubt -> rallies_for_xeno_era
+  ch22: Cain_raids_covert_sites_and_archives -> tests_Loktr_zepto_swarms -> fires_loose_techs
+  ch23: Andrw_takes_Alixs_edge_jumping + buys_splice -> dealer_works_for_Cain(entrapment)
+  ch24: Liam_publicly_exposes_decohesion_suppression -> booed_offstage -> city_comms_hostile -> must_flee
+  ch25: Alixs_finds_archive_ransacked_Ahmis_gone; Jem_leads_team_up_broadcast_shaft
+  ch26: comms_jammed + peace_forcers_waiting -> Alixs_climbs_shaft_to_abort_Jem
+  ch27: Rois_pulled_from_gala -> authorizes_Cain_unorthodox_measures
+  ch28: retreat_ambushed -> Jem_killed_by_charged_pistol -> Alixs_retrieves_disc_from_corpse
+  ch29: Alixs_takes_Jem_note_and_pistol -> janitor_disguise + master_door_switch -> airs_Mission_Airplay
+  ch30: remaining_team_captured_silent -> Alixs_blends_with_janitors_as_temp
+  ch31: escapes_past_Jem_gurney -> Liam_orders_city_evacuation
+  ch32: broadcast_goes_viral; Jem_framed; Cain_presents_unlimited_range_Loktr_swarm
+  ch33: foothills_warehouse_rendezvous; drugged_Andrw_projects_warehouse_on_PeaceHQ_monitor
+  ch34: wall_memorial_for_Jem -> battered_Andrw_returns_confessing_drone_tracking -> move_to_barrier
+  ch35: slip_through_shutdown_barrier -> spot_cops_on_high_ground -> Alixs_proposes_stealing_trucks
+  ch36: vehicles_mysteriously_unlocked_no_biometrics -> convoy_heist_into_woods
+  ch37: enter_tribal_mineshaft_tunnels -> The_Mind_logs_92pct_escape_probability_from_its_assist
+  ch38: cut_off_limping_Ahmis_descends_to_The_Mind_physical_core
+  ch39: The_Mind_absorbs_Ahmis_archives_and_self("They_were_one") -> readies_PHASE_II_SOCIOGENESIS
+  ch40: +18mo_Florida_unmanned_quantum_launch -> FreeEvo_gov_in_exile -> Alixs_ambushed_at_gunpoint
+  ch41: Rois_attends_all_human_country_club(Walker,McCauley,Equinas,Slate,Myers)
+  ch42: basement_captivity -> JZ_Barnes_window_kick_distracts -> Alixs_discovers_neural_push -> escapes_with_JZ
+  ch43: Rois_promises_humans_exclusive_quantum_rights_and_xeno_ban -> Walker_horrified_and_thrilled
+  ch44: FreedomHQ_VR_debrief(5_others_abducted_only_Alixs_escaped) + Free_Evolution_Report_livestream
+  ch45: beach_restaurant -> Shooter_chooses_JZ_over_Sam -> FreeEvo_hires_JZ_and_Shooter
+  ch46: coffee_shop_meetup -> scout_NASA_protest_and_federal_patrols
+  ch47: JZ_weaponizes_xenotracker_to_burn_undercover_fed -> NSA_Samuels_confronts_Cain
+  ch48: supermax_mind_restoration_interrogations -> terrified_snitch_demands_no_cylons_reveals_secret -> Cain_steals_gear
+  ch49: Cain_promoted_Internal_Security -> Rois_confronts_Cain_on_US_collusion_and_kidnapped_patsies
+  ch50: disguised_Shooter_films_protest -> Alixs_spots_basement_attacker_as_apparent_protest_agent
+  ch51: Cain_and_Samuels_confirm_launch_sabotage(5_of_6_assets) -> Cain_turns_Andrw_as_mole
+  ch52: Leap_Day_rocket_veers_into_crowd -> detonated_midair -> stampede + quantum_blast
+  ch53: 5_xeno_corpses_fuel_hate_crimes -> Liam_and_Alixs_flee_Florida -> PHASE_III_XENOGENESIS
+  ch54: wheel_monitors_Jimmy_and_Tex_drive_Liam_and_Elek_to_meet_ex-Second_Admin_Tyson
+  ch55: Liam_brokers_PlanB_deal(second_rocket_intel_for_Tyson_escape_seats)
+  ch56: Cain_kills_ICNN_link_between_snitch_stabbing_and_warden_suicide; Rois_approves
+  ch57: Elim_and_Sam_pose_as_FBI_to_extract_Burk -> exposes_Rois_military_xeno_kill_switch
+  ch58: Andrw_delivers_broadcast_schedules -> Cain_pays_dealer_for_lethal_splice_hot_dose
+  ch59: (-5mo_flashback) Alixs_in_barn_loft_receives_Mind_telepathy_coordinates_and_solid_metal_fob
+  ch60: Mind_triggers_power_failure_to_save_Alixs_from_ID_stop -> coords_point_to_university
+  ch61: Tera-Prime_curfews_and_Loktrs -> rogue_swarm_hits_European_tourists -> international_outcry
+  ch62: Alixs_solves_7D_intraspatial_puzzle_with_fob_under_arts_center -> meets_hovering_Ahmis
+  ch63: timeless_chamber(days=16min) -> Ahmis_trains_Alixs_in_Xenolight_state
+  ch64: Liam_briefs_PlanB_Exodus(leave_everything_behind); Rois_holds_barren_telepathic_council
+  ch65: street_ambush -> JZ_and_Shooter_save_Liam -> Sam_assigned_next_broadcast
+  ch66: Loktr_swarm_assassinates_Sam_Nox_and_9_freevos_on_air -> Jon_steadies_survivors; Cain_escalates
+  ch67: street_Loktr_slaughter_sparks_global_riots -> The_Mind_seizes_leaked_keys_and_shuts_electronic_frontier
+  ch68: PeaceHQ_sniper_wounds_Cain_shoulder -> Rois_halts_Cains_interrogation
+  ch69: rogue_Loktr_kills_28_xenos_and_1_human_child_at_school -> Rois_gleefully_fires_Cain
+  ch70: Liam_and_Mae_decode_kill_switch_medical_stream; Cain_forced_to_submit_accounting
+  ch71: (-2mo) Mind_learns_emotion_from_Ahmis_and_Alixs -> Alixs_coins_Xenolights
+  ch72: Mind_assembles_liquid_metal_female_Mindform -> warns_Alixs_of_grave_danger
+  ch73: Mindform_confesses_she_engineered_Ahmis_and_Alixs_as_precautions -> Alixs_kisses_her_and_departs
+  ch74: Alixs_calls_JZ_to_move_Liam_to_PlanB; Tyson_warns_launch_accelerated; Alixs_dispatches_to_broadcast
+  ch75: Alixs_announces_departure_and_disincorporates_immune_to_kill_switch -> Cain_orders_mass_background_slaughter
+  ch76: protesters_overwhelm_Loktrs -> Rois_attacks_The_Mind_with_strike_force
+  ch77: Liam_and_JZ_prep_departure_with_Shooter; Cain_hunts_PlanB_intel_in_crowd
+  ch78: skiff_to_US_forest_site(Area42) -> glowing_Alixs_greets_them -> rocket_X-021D_named_Exodus + cocoons
+  ch79: Liam_transforms_into_Xenolight_in_test -> trio_automates_conversion_line
+  ch80: Ahmis_sends_telepathic_farewell_and_dies_in_Mind_core
+  ch81: Mind_triggers_quake_and_nonlethal_defense_to_buy_refugee_escape_time; Tera-Prime_collapses
+  ch82: Samuels_flies_Cain_to_cliff -> Cain_watches_pilgrims_convert_into_Xenolight_stasis
+  ch83: strike_force_mines_Mind_tendrils -> Mind_sheds_nonessentials_to_guard_escape
+  ch84: pre_transformed_Tyson_walks_through_bullets_at_refinery_ambush -> wins_TPX_loyalty
+  ch85: Tyson_declares_TPX_independence -> Mind_warns_Alixs("The enemy is upon you—") -> "Farewell, my son."
+  ch86: bunker_busters_destroy_The_Mind -> exit_ping_guides_Cain -> Cain_infiltrates_Area42_in_sunhat
+  ch87: Tyson_TPX_arrives_with_Loktrs -> disables_Shooter -> insists_on_separate_upload
+  ch88: Cain_observes_Xenolight_static_repulsion_and_missing_headcount -> deduces_rocket_upload
+  ch89: Cain_snaps_provincial_xeno_neck -> alarms_interrupt_JZ_orientation -> Tyson_broadcasts
+  ch90: Alixs_and_Liam_reluctantly_defer_to_Tyson_and_start_4hr_countdown
+  ch91: Tyson_causes_stampede_and_bars_doors_for_30min_private_TPX_upload; Cain_queues
+  ch92: TPX_uploads_onto_Exodus_taking_extra_empty_pods; JZ_finds_murdered_xeno_corpse_in_closet
+  ch93: JZ_calls_Liam_quietly; Alixs_processes_final_female_pilgrim
+  ch94: Liam_floats_through_ceiling_after_seeing_corpse -> Cain_triggers_own_Xenolight_transition
+  ch95: Cain_expels_old_bullet -> tackles_and_forcibly_uploads_Alixs -> battles_Liam_through_wall
+  ch96: Alixs_wakes_in_milky_fog(Unit_15554-Zeta,Cargo_J) -> taps_ship_data; Liam_subdues_Cain_with_stone
+  ch97: Liam_expands_into_living_shield -> Cain_rams_center_and_shatters_across_forest -> Liam_orders_launch_without_him
+  ch98: Exodus_launches_with_Alixs_and_pilgrims_aboard; JZ_catches_collapsing_Liam_in_NW_grove; Liam_grieves_dead_but_rejoices_freedom
+@END
+
+@THEMATIC_INVARIANTS
+  I1: survival_requires_evolution_beyond_physical_substrate_at_the_cost_of_leaving_home_and_elders_behind
+  I2: power_and_hate_survive_transcendence(Tyson_factionalism, Cain_becoming_what_he_loathes_solely_to_kill)
+  I3: true_intelligence_learns_emotion_from_fragile_minds_and_chooses_sacrifice_over_self_preservation(The_Mind, Liam)
+  I4: inner_stillness_and_human_witness(JZ)_anchor_technological_apotheosis
+@END
+
+@VERBATIM_CALIBRATION_ANCHORS
+  [ch01]: "Unrest was on the rise, much more than government officials liked to admit. The xeno-resonants were sick of playing second fiddle to a bunch of lazy humans. Only the promise of the quantum leap had kept a lid on things this long—but the lid was starting to rattle."
+  [ch19]: "Not painful, per se, but invasive, and in the most intimate sense. He felt as though his mind had been split open, and was leaking information out into the room, instead of comfortably resting in his head as usual. And he felt as though he was laid bare for all to see, naked in a primal sense, frightened, and extremely vulnerable."
+  [ch39]: "Then his mind was no longer his, though not in any sort of a frightening way. Soon, he was larger than the city, but he wasn’t thinking in individual terms any longer."
+  [ch67]: "As the lucky ones looked back to their lost friends, powerless to help, a few remained clearheaded enough to record what was going on. The videos marked no screams, no writhing, not even a last breath. Just life to lifelessness in the blink of an eye, and the dull thud of bodies hitting the ground."
+  [ch96]: "A milky fog swirled before Alixs’ eyes. Dazed, he looked down and around, trying to find the end of it. It felt like he was floating, drifting atop a gentle surf, though his senses indicated otherwise."
+@END
+
+@THIRD_AGENT_RECONSTRUCTION_CHECK
+  pass_condition: "A third agent reading ONLY this file can accurately reconstruct: (1) Alixs's 3-phase arc from UTP student -> Freevo broadcaster -> Xenolight aboard Exodus; (2) The Mind's secret creation/protection of Ahmis & Alixs and final sacrifice; (3) Rois/Cain/Samuels's Leap Day sabotage, kill-switch, and Cain's Area 42 destruction; (4) Tyson's TPX schism; (5) Liam & J.Z. remaining on Earth."
+  next_reads_for_human: { live_book: "https://mybook.to/solariandeep", upcoming_2027: "The Vibrants (Book I of The Resona Accords)", substack: "https://daviddeanehaskellstories.substack.com" }
+@END

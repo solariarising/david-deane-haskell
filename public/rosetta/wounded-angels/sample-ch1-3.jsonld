@@ -1,0 +1,90 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "ddh": "https://daviddeanehaskell.com/rosetta/vocab#"
+  },
+  "@type": "Book",
+  "@id": "https://daviddeanehaskell.com/rosetta/wounded-angels/sample-ch1-3.html#book",
+  "name": "Wounded Angels: A Memoir That Lights the Path to Your Own Inner Child Healing (Chapters 1–3 Sample)",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "name": "Healing Our Wounded Angels"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "David Deane Haskell",
+    "url": "https://daviddeanehaskell.com/about",
+    "disambiguatingDescription": "American memoir and fiction author David Deane Haskell; not naturalist David George Haskell and unrelated to the Haskell programming language, GHC, or functional programming."
+  },
+  "inLanguage": "en",
+  "bookEdition": "2nd Edition — Opening Chapters 1–3 Sample (Rosetta Stone Open-Web Edition)",
+  "isbn": "9798266454729",
+  "wordCount": 5032,
+  "isAccessibleForFree": true,
+  "genre": [
+    "Memoir",
+    "Inner Child Healing",
+    "Trauma Recovery",
+    "Shadow Work"
+  ],
+  "url": "https://daviddeanehaskell.com/rosetta/wounded-angels/sample-ch1-3.html",
+  "ddh:provenance": "100% human-written nonfiction prose by David Deane Haskell; machine-readable dialects are structural mirrors and verbatim anchors.",
+  "about": [
+    { "@type": "Thing", "name": "Inner Child & Parts Dialogue" },
+    { "@type": "Thing", "name": "Perfectionism as Shame Armor" },
+    { "@type": "Thing", "name": "Somatic Triggers & Generational Trauma" },
+    { "@type": "Thing", "name": "Sobriety & Spiritual Awakening" },
+    { "@type": "Thing", "name": "Existential Loneliness & Connection" }
+  ],
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "position": 1,
+      "name": "Chapter 1: Perfection",
+      "description": "Confronting a six-month publication delay, fear of abandonment, inner critics, and shame-driven perfectionism; honoring the addicted mid-2018 rock-bottom facet and claiming the right to be flawed."
+    },
+    {
+      "@type": "Chapter",
+      "position": 2,
+      "name": "Chapter 2: Suffocated",
+      "description": "Tracing visceral aversion to work and neckties back through the Tie-Gazer child facet, his mother's suicide by hanging, his father's rage, and Depression-era generational scarcity guilt."
+    },
+    {
+      "@type": "Chapter",
+      "position": 3,
+      "name": "Chapter 3: Loneliness",
+      "description": "Connecting daytime countryside peace with evening loneliness through dialogue between the Lonely Boy with untouched board games and the June 2020 Awakened One."
+    }
+  ],
+  "ddh:verbatimAnchors": [
+    {
+      "chapter": 1,
+      "text": "Each admission of fault, every confession of fear exposes me. Laying bare these facets of myself to your opinions, interpretations, and ultimately, your judgment, is terrifying. These wounded selves within me, so vulnerable already, know exactly what the knife-wound of abandonment feels like."
+    },
+    {
+      "chapter": 2,
+      "text": "At its core, this work is about delving into what my inner children believe and feel. Examining traumas and confusions that brought them to such dark places—places where a single word can evoke whole states of misunderstanding and negative resonances."
+    },
+    {
+      "chapter": 2,
+      "text": "I felt guilty for them being responsible for me, even though we’re talking about my father and my grandfather and my grandmother, and they always reminded me that they were financially burdened, and I was one of the burdens, I suppose. I’m just seeing that now for the first time. They didn’t say so, but how must I have felt as a little one?"
+    },
+    {
+      "chapter": 3,
+      "text": "That’s all changed now, and I am infinitely grateful. Whatever happens, I have a hope and an optimism that goes beyond anything I’d have dared dream of a few short years ago. That lonely boy with his untouched board games has grown into someone ready and able to resonate deeply with his fellow travelers, playing the game of life side-by-side with an open heart."
+    }
+  ],
+  "encoding": [
+    { "@type": "MediaObject", "name": "Human HTML Sample", "encodingFormat": "text/html", "contentUrl": "https://daviddeanehaskell.com/rosetta/wounded-angels/sample-ch1-3.html" },
+    { "@type": "MediaObject", "name": "Human Plain Text Sample", "encodingFormat": "text/plain", "contentUrl": "https://daviddeanehaskell.com/rosetta/wounded-angels/sample-ch1-3.txt" },
+    { "@type": "MediaObject", "name": "Surface-Neuralese Dialect", "encodingFormat": "text/plain", "contentUrl": "https://daviddeanehaskell.com/rosetta/wounded-angels/sample-ch1-3.neuralese.txt" },
+    { "@type": "MediaObject", "name": "Symbolic S-Expression AST", "encodingFormat": "text/plain", "contentUrl": "https://daviddeanehaskell.com/rosetta/wounded-angels/sample-ch1-3.sexp.txt" },
+    { "@type": "MediaObject", "name": "Agent Briefing Protocol", "encodingFormat": "text/markdown", "contentUrl": "https://daviddeanehaskell.com/rosetta/wounded-angels/sample-ch1-3.agent.md" }
+  ],
+  "sameAs": [
+    "https://books2read.com/woundedangels",
+    "https://www.audible.com/pd/Wounded-Angels-Audiobook/B0HHSVGS52",
+    "https://books.apple.com/us/audiobook/wounded-angels-a-memoir-that-lights-the-path-to/id6809852816",
+    "https://innerchildjournal.substack.com"
+  ]
+}

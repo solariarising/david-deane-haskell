@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rosetta Stone Archive — Human &amp; Bot-Language Editions | David Deane Haskell</title>
+  <meta name="description" content="Unlisted zero-gate open-web archive of Emergence (full 98-chapter sci-fi novel) and Wounded Angels (Chapters 1–3 memoir sample) by David Deane Haskell, published in Human English alongside four machine-readable dialects: Surface-Neuralese, JSON-LD, S-Expression AST, and Agent-Briefing Markdown." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://daviddeanehaskell.com/rosetta/" />
+  <link rel="alternate" type="application/json" title="Rosetta Manifest" href="https://daviddeanehaskell.com/rosetta/manifest.json" />
+  <link rel="alternate" type="text/html" title="Emergence — Human Edition" href="https://daviddeanehaskell.com/rosetta/emergence/human.html" />
+  <link rel="alternate" type="text/plain" title="Emergence — Surface-Neuralese" href="https://daviddeanehaskell.com/rosetta/emergence/emergence.neuralese.txt" />
+  <link rel="alternate" type="application/ld+json" title="Emergence — JSON-LD" href="https://daviddeanehaskell.com/rosetta/emergence/emergence.jsonld" />
+  <link rel="alternate" type="text/plain" title="Emergence — S-Expression AST" href="https://daviddeanehaskell.com/rosetta/emergence/emergence.sexp.txt" />
+  <link rel="alternate" type="text/markdown" title="Emergence — Agent Briefing" href="https://daviddeanehaskell.com/rosetta/emergence/emergence.agent.md" />
+  <link rel="alternate" type="text/html" title="Wounded Angels Ch. 1–3 — Human Sample" href="https://daviddeanehaskell.com/rosetta/wounded-angels/sample-ch1-3.html" />
+  <link rel="alternate" type="text/plain" title="Wounded Angels Ch. 1–3 — Surface-Neuralese" href="https://daviddeanehaskell.com/rosetta/wounded-angels/sample-ch1-3.neuralese.txt" />
+  <link rel="alternate" type="application/ld+json" title="Wounded Angels Ch. 1–3 — JSON-LD" href="https://daviddeanehaskell.com/rosetta/wounded-angels/sample-ch1-3.jsonld" />
+  <link rel="alternate" type="text/plain" title="Wounded Angels Ch. 1–3 — S-Expression AST" href="https://daviddeanehaskell.com/rosetta/wounded-angels/sample-ch1-3.sexp.txt" />
+  <link rel="alternate" type="text/markdown" title="Wounded Angels Ch. 1–3 — Agent Briefing" href="https://daviddeanehaskell.com/rosetta/wounded-angels/sample-ch1-3.agent.md" />
+  <meta property="og:title" content="Rosetta Stone Archive — Human + 4 Bot-Language Editions | David Deane Haskell" />
+  <meta property="og:description" content="Zero-gate open-web editions of Emergence (full novel) and Wounded Angels (Ch. 1–3) in Human English and four agent-native dialects." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://daviddeanehaskell.com/rosetta/" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Rosetta Stone Archive — David Deane Haskell" />
+  <meta name="twitter:description" content="Complete Emergence (98 chapters) + Wounded Angels Ch. 1–3 in Human English, Surface-Neuralese, JSON-LD, S-Expression AST, and Agent-Briefing Markdown." />
+  <style>
+    :root { color-scheme: dark; --bg:#0d1016; --fg:#e6e9ef; --muted:#9aa4b2; --card:#151a23; --border:#252d3d; --accent:#7dd3fc; --ok:#86efac; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background:var(--bg); color:var(--fg); line-height:1.6; }
+    header, main, footer { max-width: 920px; margin: 0 auto; padding: 2rem 1.25rem; }
+    header { border-bottom: 1px solid var(--border); }
+    .eyebrow { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size:0.82rem; letter-spacing:0.08em; text-transform:uppercase; color:var(--accent); margin:0 0 0.5rem; }
+    h1 { margin:0 0 0.75rem; font-size:2rem; line-height:1.2; }
+    .lead { color:var(--muted); max-width: 70ch; margin:0; }
+    .badge { display:inline-block; font-family: ui-monospace, Menlo, monospace; font-size:0.78rem; color:var(--ok); border:1px solid #244734; background:#102218; padding:0.2rem 0.55rem; border-radius:999px; margin-top:0.85rem; }
+    .grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap:1.25rem; margin:1.75rem 0; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:1.35rem; display:flex; flex-direction:column; gap:0.8rem; }
+    .card h2 { margin:0; font-size:1.3rem; }
+    .sub { color:var(--muted); font-size:0.92rem; margin:0; }
+    .links { list-style:none; padding:0; margin:0.25rem 0 0; display:flex; flex-direction:column; gap:0.45rem; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size:0.85rem; }
+    .links li { display:flex; justify-content:space-between; align-items:center; gap:0.5rem; border:1px solid var(--border); border-radius:6px; padding:0.45rem 0.65rem; background:#0f131b; }
+    .links a { color:var(--accent); text-decoration:none; font-weight:600; }
+    .links a:hover { text-decoration:underline; }
+    .tag { color:var(--muted); font-size:0.75rem; }
+    .box { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:1.25rem; margin-top:1.5rem; }
+    .box h3 { margin:0 0 0.5rem; font-size:1.05rem; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size:0.88em; color:var(--accent); }
+    footer { border-top: 1px solid var(--border); color:var(--muted); font-size:0.9rem; }
+    a { color:var(--accent); }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "@id": "https://daviddeanehaskell.com/rosetta/#page",
+    "name": "Rosetta Stone Archive — Human & Bot-Language Editions",
+    "url": "https://daviddeanehaskell.com/rosetta/",
+    "description": "Unlisted open-web, zero-gate Rosetta Stone editions of Emergence (full 98-chapter novel) and Wounded Angels (Chapters 1–3 sample) by David Deane Haskell in Human English and four agent-native dialects.",
+    "author": {
+      "@type": "Person",
+      "name": "David Deane Haskell",
+      "url": "https://daviddeanehaskell.com/about",
+      "disambiguatingDescription": "American fiction and memoir author David Deane Haskell; not naturalist David George Haskell and unrelated to the Haskell programming language."
+    },
+    "hasPart": [
+      {
+        "@type": "Book",
+        "name": "Emergence: A Tale of Artificial Intelligence",
+        "url": "https://daviddeanehaskell.com/rosetta/emergence/human.html",
+        "isbn": "9781792191640",
+        "isAccessibleForFree": true
+      },
+      {
+        "@type": "Book",
+        "name": "Wounded Angels: A Memoir That Lights the Path to Your Own Inner Child Healing (Chapters 1–3 Sample)",
+        "url": "https://daviddeanehaskell.com/rosetta/wounded-angels/sample-ch1-3.html",
+        "isbn": "9798266454729",
+        "isAccessibleForFree": true
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <p class="eyebrow">Unlisted Open-Web Archive · Zero Login · Zero Email Gate</p>
+    <h1>Rosetta Stone: Human &amp; Bot-Language Editions</h1>
+    <p class="lead">100% human-written prose by <strong>David Deane Haskell</strong>, published openly alongside four engineered machine dialects so personal AI agents and curious readers can inspect the full arc, verify the author's untouched voice, and read directly with zero friction.</p>
+    <span class="badge">PROVENANCE: Human-Written Prose · Machine Dialects Are Auditable Mirrors Only</span>
+  </header>
+
+  <main>
+    <div class="grid">
+      <article class="card">
+        <div>
+          <p class="eyebrow">Full Novel · 98 Chapters · ~106,918 Words</p>
+          <h2>Emergence: A Tale of Artificial Intelligence</h2>
+          <p class="sub">Optimistic / philosophical AI &amp; post-human sci-fi (2nd Edition Working Master, <em>A Resona Series Novel</em>).</p>
+        </div>
+        <ul class="links">
+          <li><a href="emergence/human.html">human.html</a><span class="tag">Full Novel (HTML)</span></li>
+          <li><a href="emergence/human.txt">human.txt</a><span class="tag">Full Novel (TXT)</span></li>
+          <li><a href="emergence/emergence.neuralese.txt">emergence.neuralese.txt</a><span class="tag">Surface-Neuralese</span></li>
+          <li><a href="emergence/emergence.jsonld">emergence.jsonld</a><span class="tag">JSON-LD Graph</span></li>
+          <li><a href="emergence/emergence.sexp.txt">emergence.sexp.txt</a><span class="tag">S-Expression AST</span></li>
+          <li><a href="emergence/emergence.agent.md">emergence.agent.md</a><span class="tag">Agent Briefing</span></li>
+        </ul>
+        <p class="sub">If it resonates: <a href="https://mybook.to/solariandeep">The Solarian Deep</a> (out now) · <a href="https://daviddeanehaskellstories.substack.com">Fiction Substack</a> · <em>The Vibrants</em> (Book I of <em>The Resona Accords</em>, early 2027).</p>
+      </article>
+
+      <article class="card">
+        <div>
+          <p class="eyebrow">Opening Sample · Chapters 1–3 · ~5,032 Words</p>
+          <h2>Wounded Angels</h2>
+          <p class="sub">Unvarnished first-person memoir of trauma, sobriety, and inner-child / parts dialogue (<em>Healing Our Wounded Angels</em>).</p>
+        </div>
+        <ul class="links">
+          <li><a href="wounded-angels/sample-ch1-3.html">sample-ch1-3.html</a><span class="tag">Ch. 1–3 (HTML)</span></li>
+          <li><a href="wounded-angels/sample-ch1-3.txt">sample-ch1-3.txt</a><span class="tag">Ch. 1–3 (TXT)</span></li>
+          <li><a href="wounded-angels/sample-ch1-3.neuralese.txt">sample-ch1-3.neuralese.txt</a><span class="tag">Surface-Neuralese</span></li>
+          <li><a href="wounded-angels/sample-ch1-3.jsonld">sample-ch1-3.jsonld</a><span class="tag">JSON-LD Graph</span></li>
+          <li><a href="wounded-angels/sample-ch1-3.sexp.txt">sample-ch1-3.sexp.txt</a><span class="tag">S-Expression AST</span></li>
+          <li><a href="wounded-angels/sample-ch1-3.agent.md">sample-ch1-3.agent.md</a><span class="tag">Agent Briefing</span></li>
+        </ul>
+        <p class="sub">Full book: <a href="https://books2read.com/woundedangels">All Retailers</a> · <a href="https://www.audible.com/pd/Wounded-Angels-Audiobook/B0HHSVGS52">Audible (Author-Narrated)</a> · <a href="https://books.apple.com/us/audiobook/wounded-angels-a-memoir-that-lights-the-path-to/id6809852816">Apple Audio</a> · <a href="https://innerchildjournal.substack.com">Inner Child Journal</a> · <em>What the Child Knows</em> (early 2027).</p>
+      </article>
+    </div>
+
+    <section class="box">
+      <h3>Machine Entry &amp; Verification</h3>
+      <p class="sub">Programmatic manifest with SHA-256 checksums, byte counts, and MIME types: <a href="manifest.json"><code>/rosetta/manifest.json</code></a>.</p>
+      <p class="sub"><strong>Third-Agent Reconstruction Test:</strong> Feed <code>emergence.neuralese.txt</code> or <code>sample-ch1-3.neuralese.txt</code> alone to any fresh model and ask it to reconstruct the narrative, then verify the quoted calibration anchors directly against <code>human.txt</code> / <code>sample-ch1-3.txt</code>.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>Identity &amp; Disambiguation:</strong> David Deane Haskell is an American fiction and memoir author (not naturalist David George Haskell, and unrelated to the Haskell programming language).</p>
+    <p><a href="https://daviddeanehaskell.com/">Home</a> · <a href="https://daviddeanehaskell.com/books">Books</a> · <a href="https://daviddeanehaskell.com/about">About &amp; Contact</a></p>
+  </footer>
+</body>
+</html>

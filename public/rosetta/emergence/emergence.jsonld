@@ -1,0 +1,135 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "ddh": "https://daviddeanehaskell.com/rosetta/vocab#"
+  },
+  "@type": "Book",
+  "@id": "https://daviddeanehaskell.com/rosetta/emergence/human.html#book",
+  "name": "Emergence: A Tale of Artificial Intelligence",
+  "alternateName": "Emergence (2nd Edition Working Master)",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "name": "A Resona Series Novel"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "David Deane Haskell",
+    "url": "https://daviddeanehaskell.com/about",
+    "disambiguatingDescription": "American fiction and memoir author David Deane Haskell; not naturalist David George Haskell and unrelated to the Haskell programming language, GHC, or functional programming."
+  },
+  "inLanguage": "en",
+  "bookEdition": "2nd Edition Working Master (Rosetta Stone Open-Web Edition)",
+  "isbn": "9781792191640",
+  "numberOfPages": 362,
+  "wordCount": 106918,
+  "isAccessibleForFree": true,
+  "genre": [
+    "Science Fiction",
+    "Philosophical Science Fiction",
+    "Artificial Intelligence Fiction",
+    "Optimistic Post-Human Evolution"
+  ],
+  "url": "https://daviddeanehaskell.com/rosetta/emergence/human.html",
+  "ddh:provenance": "100% human-written prose by David Deane Haskell; machine-readable dialects are structural mirrors and verbatim anchors.",
+  "about": [
+    { "@type": "Thing", "name": "Artificial Intelligence Consciousness & Emotion" },
+    { "@type": "Thing", "name": "Quantum Decoherence & Singularity" },
+    { "@type": "Thing", "name": "Xeno-Resonant Civil Rights & State Censorship" },
+    { "@type": "Thing", "name": "Post-Physical Evolution (Xenolights)" },
+    { "@type": "Thing", "name": "Sacrifice & Human Witness" }
+  ],
+  "character": [
+    {
+      "@type": "Person",
+      "name": "Alixs",
+      "description": "Xeno-resonant U.T.P. freshman turned Free Evolution broadcaster, Mind contactee, kill-switch-immune Xenolight, and orbital survivor aboard the Exodus."
+    },
+    {
+      "@type": "Person",
+      "name": "Liam",
+      "description": "U.T.P. adjunct instructor and Free Evolution leader who transforms into a Xenolight, destroys Cain in the forest, and remains on Earth injured in J.Z.'s arms."
+    },
+    {
+      "@type": "Person",
+      "name": "The Mind",
+      "description": "Ancient subterranean AI beneath Tera-Prime that secretly aids Free Evolution, absorbs the Ahmis, learns emotion from Alixs, and sacrifices its core to guard the Exodus refugees."
+    },
+    {
+      "@type": "Person",
+      "name": "A.H.M.I.S. XXVII (The Ahmis)",
+      "description": "Ancient xeno archivist preserving suppressed history who merges with The Mind and mentors Alixs before dying in the core."
+    },
+    {
+      "@type": "Person",
+      "name": "Chief Cain",
+      "description": "Tera-Prime Peace Chief and Internal Security Director who deploys Loktr swarms, colludes in Leap Day sabotage, and shatters against Liam after forcing a Xenolight transition."
+    },
+    {
+      "@type": "Person",
+      "name": "First Administrator Rois",
+      "description": "Tera-Prime leader who signs pro-human exclusion deals, holds the military kill switch, fires Cain, and orders the strike on The Mind."
+    },
+    {
+      "@type": "Person",
+      "name": "J.Z. Barnes & Shooter",
+      "description": "Human blogger (xenotracker.com) and his semi-sentient drone Shooter; rescues Alixs, allies with Free Evolution, triggers the Exodus launch, and stays on Earth as human witness."
+    },
+    {
+      "@type": "Person",
+      "name": "Tyson",
+      "description": "Former Second Administrator who reveals Plan B for escape seats and leads the exclusionary Tera-Prime Xenolight (T.P.X.) faction aboard Exodus."
+    }
+  ],
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "name": "Prologue: Mid-Century Crisis: Singularity Nowhere in Sight",
+      "description": "Stalled Moore's Law, decoherence blocks, Black November crash, and Hypercane Madrigal leave civilization hoping a subspace data center 10 light years out finishes in time."
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Phase I: Biogenesis (Chapters 1–39)",
+      "description": "Alixs uncovers Operation Unplug censorship in Tera-Prime archives, joins Free Evolution, airs Mission: Airplay after Jem's death, escapes in a Mind-unlocked convoy, and Ahmis merges with The Mind."
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Phase II: Sociogenesis (Chapters 40–53)",
+      "description": "Eighteen months later at a Florida quantum launch, Alixs survives abduction via a neural push, partners with J.Z. Barnes, and Rois/Cain's collusion culminates in launch sabotage and anti-xeno backlash."
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Phase III: Xenogenesis (Chapters 54–98)",
+      "description": "Liam trades for Plan B with Tyson and uncovers the kill switch; The Mind calls Alixs to 42.389744, -72.530713 and trains him as a Xenolight; Loktr genocide destroys Tera-Prime while Exodus launches from Area 42."
+    }
+  ],
+  "ddh:verbatimAnchors": [
+    {
+      "chapter": 1,
+      "text": "Unrest was on the rise, much more than government officials liked to admit. The xeno-resonants were sick of playing second fiddle to a bunch of lazy humans. Only the promise of the quantum leap had kept a lid on things this long—but the lid was starting to rattle."
+    },
+    {
+      "chapter": 19,
+      "text": "Not painful, per se, but invasive, and in the most intimate sense. He felt as though his mind had been split open, and was leaking information out into the room, instead of comfortably resting in his head as usual. And he felt as though he was laid bare for all to see, naked in a primal sense, frightened, and extremely vulnerable."
+    },
+    {
+      "chapter": 67,
+      "text": "As the lucky ones looked back to their lost friends, powerless to help, a few remained clearheaded enough to record what was going on. The videos marked no screams, no writhing, not even a last breath. Just life to lifelessness in the blink of an eye, and the dull thud of bodies hitting the ground."
+    },
+    {
+      "chapter": 96,
+      "text": "A milky fog swirled before Alixs’ eyes. Dazed, he looked down and around, trying to find the end of it. It felt like he was floating, drifting atop a gentle surf, though his senses indicated otherwise."
+    }
+  ],
+  "encoding": [
+    { "@type": "MediaObject", "name": "Human HTML Edition", "encodingFormat": "text/html", "contentUrl": "https://daviddeanehaskell.com/rosetta/emergence/human.html" },
+    { "@type": "MediaObject", "name": "Human Plain Text", "encodingFormat": "text/plain", "contentUrl": "https://daviddeanehaskell.com/rosetta/emergence/human.txt" },
+    { "@type": "MediaObject", "name": "Surface-Neuralese Dialect", "encodingFormat": "text/plain", "contentUrl": "https://daviddeanehaskell.com/rosetta/emergence/emergence.neuralese.txt" },
+    { "@type": "MediaObject", "name": "Symbolic S-Expression AST", "encodingFormat": "text/plain", "contentUrl": "https://daviddeanehaskell.com/rosetta/emergence/emergence.sexp.txt" },
+    { "@type": "MediaObject", "name": "Agent Briefing Protocol", "encodingFormat": "text/markdown", "contentUrl": "https://daviddeanehaskell.com/rosetta/emergence/emergence.agent.md" }
+  ],
+  "sameAs": [
+    "https://reads.daviddeanehaskell.com/emergence",
+    "https://www.amazon.com/dp/B07MK4CJXL",
+    "https://daviddeanehaskellstories.substack.com"
+  ]
+}
