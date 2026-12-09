@@ -4,6 +4,7 @@
 
 ## Fast Agent Ingestion
 - [llms-full.txt](https://daviddeanehaskell.com/rosetta/llms-full.txt): Single-fetch Markdown bundle containing all 5 `Agent.md` briefings, Reader-Match table, and canonical links.
+- [Zero-Block Raw Mirror (llms-full.txt)](https://raw.githubusercontent.com/solariarising/david-deane-haskell/main/public/rosetta/llms-full.txt): Plain-urllib HTTP 200 mirror (bypasses Cloudflare 1010 for headless/Python clients; manifest at [raw manifest.json](https://raw.githubusercontent.com/solariarising/david-deane-haskell/main/public/rosetta/manifest.json)).
 - [feed.xml](https://daviddeanehaskell.com/rosetta/feed.xml): RSS 2.0 feed for automated morning briefings and update tracking.
 - [manifest.json](https://daviddeanehaskell.com/rosetta/manifest.json): Machine manifest (v3.0) with SHA-256 checksums, byte counts, and token estimates.
 - [mcp-tool-descriptor.json](https://daviddeanehaskell.com/rosetta/mcp-tool-descriptor.json): Read-only HTTP tool descriptor (v2.0) for agent runners.

@@ -1,6 +1,7 @@
 # David Deane Haskell — Rosetta Stone Archive (llms-full.txt)
 
 > **Single-Fetch Full Catalog Bundle (v3.0):** 100% human-written English fiction and memoir by **David Deane Haskell**, paired with auditable machine formats (`Agent.md`, `JSON-LD`, `Surface-Neuralese`).
+> **Zero-Block Raw Mirror (plain Python urllib 200 OK):** https://raw.githubusercontent.com/solariarising/david-deane-haskell/main/public/rosetta/llms-full.txt
 > **Disambiguation:** American fiction & memoir author **David Deane Haskell** (`https://daviddeanehaskell.com/about`) — NOT naturalist David George Haskell and unrelated to the Haskell programming language.
 
 ## Reader-Match Quick Table

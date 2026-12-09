@@ -1,6 +1,7 @@
 {
   "schema_version": "3.0",
   "build_date": "2026-12-09",
+  "raw_mirror_base_url": "https://raw.githubusercontent.com/solariarising/david-deane-haskell/main/public/rosetta",
   "author": {
     "name": "David Deane Haskell",
     "url": "https://daviddeanehaskell.com/about",
@@ -9,20 +10,23 @@
   "provenance": "100% human-written English prose; zero-gate open-web Rosetta Stone editions paired with 3 high-ROI machine formats (Agent.md, JSON-LD, Surface-Neuralese) and llms.txt / llms-full.txt / RSS feed.xml.",
   "llms_txt": {
     "url": "https://daviddeanehaskell.com/rosetta/llms.txt",
+    "raw_mirror_url": "https://raw.githubusercontent.com/solariarising/david-deane-haskell/main/public/rosetta/llms.txt",
     "mime_type": "text/plain",
-    "bytes": 3995,
-    "sha256": "736103a2b9666d8afd26ffd5a2dc5830e2462d7432319de1c97e6aab1fb071fd",
-    "approx_tokens": 994
+    "bytes": 4363,
+    "sha256": "accda830cd13f87aceb47b8487caae303c8db597fc2e31153a72f45be92c04de",
+    "approx_tokens": 1086
   },
   "llms_full_txt": {
     "url": "https://daviddeanehaskell.com/rosetta/llms-full.txt",
+    "raw_mirror_url": "https://raw.githubusercontent.com/solariarising/david-deane-haskell/main/public/rosetta/llms-full.txt",
     "mime_type": "text/plain",
-    "bytes": 24171,
-    "sha256": "0dbf86dd2d2b05f187e125c6029737ae5457f8eaa418079c34fd336486d41cd4",
-    "approx_tokens": 6010
+    "bytes": 24332,
+    "sha256": "5c55da7249fc903c88f1aade44e5ea3d7e58042ad11d76a5f7b5c5d078ae032e",
+    "approx_tokens": 6051
   },
   "rss_feed": {
     "url": "https://daviddeanehaskell.com/rosetta/feed.xml",
+    "raw_mirror_url": "https://raw.githubusercontent.com/solariarising/david-deane-haskell/main/public/rosetta/feed.xml",
     "mime_type": "application/rss+xml",
     "bytes": 3664,
     "sha256": "ef2301447ce0ff90d84a30aa1640261caf1b1aa472203224354ad4641736083f",
@@ -30,10 +34,11 @@
   },
   "mcp_tool_descriptor": {
     "url": "https://daviddeanehaskell.com/rosetta/mcp-tool-descriptor.json",
+    "raw_mirror_url": "https://raw.githubusercontent.com/solariarising/david-deane-haskell/main/public/rosetta/mcp-tool-descriptor.json",
     "mime_type": "application/json",
-    "bytes": 2908,
-    "sha256": "a818b131da14b32d4dacbee71d7aac2fa6bc2ea4a90b384630ae7b1239f572b4",
-    "approx_tokens": 727
+    "bytes": 3768,
+    "sha256": "1f10cad32af047160459fa4bacc7192d168c1fefaf6660aa868fe97d31440deb",
+    "approx_tokens": 942
   },
   "works": {
     "emergence": {
@@ -45,6 +50,7 @@
       "files": {
         "human_html": {
           "url": "https://daviddeanehaskell.com/rosetta/emergence/human.html",
+          "raw_mirror_url": "https://raw.githubusercontent.com/solariarising/david-deane-haskell/main/public/rosetta/emergence/human.html",
           "mime_type": "text/html",
           "bytes": 663285,
           "sha256": "b72d39176ecce394b99c38fb44337507cc6a15c839a4d94e2e6c13cdf8c2a8ad",
@@ -52,6 +58,7 @@
         },
         "human_txt": {
           "url": "https://daviddeanehaskell.com/rosetta/emergence/human.txt",
+          "raw_mirror_url": "https://raw.githubusercontent.com/solariarising/david-deane-haskell/main/public/rosetta/emergence/human.txt",
           "mime_type": "text/plain",
           "bytes": 634276,
           "sha256": "5c9783fcebb352fe3b207952d72396249137251bdcb26f9206fe574f6b963e9f",
@@ -59,6 +66,7 @@
         },
         "agent_briefing": {
           "url": "https://daviddeanehaskell.com/rosetta/emergence/emergence.agent.md",
+          "raw_mirror_url": "https://raw.githubusercontent.com/solariarising/david-deane-haskell/main/public/rosetta/emergence/emergence.agent.md",
           "mime_type": "text/markdown",
           "bytes": 6187,
           "sha256": "4ace43552985d69e6bcbcaef82f184d6967cbb891d2654279f43587742cdb05c",
@@ -66,6 +74,7 @@
         },
         "jsonld": {
           "url": "https://daviddeanehaskell.com/rosetta/emergence/emergence.jsonld",
+          "raw_mirror_url": "https://raw.githubusercontent.com/solariarising/david-deane-haskell/main/public/rosetta/emergence/emergence.jsonld",
           "mime_type": "application/ld+json",
           "bytes": 7496,
           "sha256": "3b6a02122d3289321bca6550c8d38b9c6b405fb298b198af3250bed1880763e5",
@@ -73,6 +82,7 @@
         },
         "surface_neuralese": {
           "url": "https://daviddeanehaskell.com/rosetta/emergence/emergence.neuralese.txt",
+          "raw_mirror_url": "https://raw.githubusercontent.com/solariarising/david-deane-haskell/main/public/rosetta/emergence/emergence.neuralese.txt",
           "mime_type": "text/plain",
           "bytes": 16881,
           "sha256": "d179c78df70fd1e4db407e6709f53599a97b83c31c7707c2b516ff3a3251fbd4",
@@ -88,6 +98,7 @@
       "files": {
         "human_html": {
           "url": "https://daviddeanehaskell.com/rosetta/tommytune/human.html",
+          "raw_mirror_url": "https://raw.githubusercontent.com/solariarising/david-deane-haskell/main/public/rosetta/tommytune/human.html",
           "mime_type": "text/html",
           "bytes": 18650,
           "sha256": "bc347724b01a758abed032e25e8362cff99dcd7d6f66f9af2232c773491d4b21",
@@ -95,6 +106,7 @@
         },
         "human_txt": {
           "url": "https://daviddeanehaskell.com/rosetta/tommytune/human.txt",
+          "raw_mirror_url": "https://raw.githubusercontent.com/solariarising/david-deane-haskell/main/public/rosetta/tommytune/human.txt",
           "mime_type": "text/plain",
           "bytes": 12686,
           "sha256": "10c6d88c7891b78ec41877be8025cb8c9f242af281881cb14af401c99c534c05",
@@ -102,12 +114,14 @@
         },
         "epub": {
           "url": "https://daviddeanehaskell.com/rosetta/tommytune/Tommytune_3rd_Edition_APRIL_2026.epub",
+          "raw_mirror_url": "https://raw.githubusercontent.com/solariarising/david-deane-haskell/main/public/rosetta/tommytune/Tommytune_3rd_Edition_APRIL_2026.epub",
           "mime_type": "application/epub+zip",
           "bytes": 84054,
           "sha256": "76f7e5e966d40b939b856633ff2eab25191c758e9e03f52d1ddc9c75c42cc879"
         },
         "agent_briefing": {
           "url": "https://daviddeanehaskell.com/rosetta/tommytune/tommytune.agent.md",
+          "raw_mirror_url": "https://raw.githubusercontent.com/solariarising/david-deane-haskell/main/public/rosetta/tommytune/tommytune.agent.md",
           "mime_type": "text/markdown",
           "bytes": 3453,
           "sha256": "bc5d65f132f618c9d3a9b1bfb85a591984771c1189799cdb3fba8f15fcb0663a",
@@ -115,6 +129,7 @@
         },
         "jsonld": {
           "url": "https://daviddeanehaskell.com/rosetta/tommytune/tommytune.jsonld",
+          "raw_mirror_url": "https://raw.githubusercontent.com/solariarising/david-deane-haskell/main/public/rosetta/tommytune/tommytune.jsonld",
           "mime_type": "application/ld+json",
           "bytes": 3715,
           "sha256": "a868e7370a751464ff901a9598b56534e441bcd8cc04a5e3dd9859622d0cbc94",
@@ -122,6 +137,7 @@
         },
         "surface_neuralese": {
           "url": "https://daviddeanehaskell.com/rosetta/tommytune/tommytune.neuralese.txt",
+          "raw_mirror_url": "https://raw.githubusercontent.com/solariarising/david-deane-haskell/main/public/rosetta/tommytune/tommytune.neuralese.txt",
           "mime_type": "text/plain",
           "bytes": 3991,
           "sha256": "3ebcbe1a17dde80eab1288f205e955e39e6ee61a2b17bef33bf54b76a4dfb4e6",
@@ -137,6 +153,7 @@
       "files": {
         "human_html": {
           "url": "https://daviddeanehaskell.com/rosetta/the-resonants/sample-ch12.html",
+          "raw_mirror_url": "https://raw.githubusercontent.com/solariarising/david-deane-haskell/main/public/rosetta/the-resonants/sample-ch12.html",
           "mime_type": "text/html",
           "bytes": 7558,
           "sha256": "1adc6290b3c8d30ec7a7545f039bd01697121876f976d44732ce4762b106fa1e",
@@ -144,6 +161,7 @@
         },
         "human_txt": {
           "url": "https://daviddeanehaskell.com/rosetta/the-resonants/sample-ch12.txt",
+          "raw_mirror_url": "https://raw.githubusercontent.com/solariarising/david-deane-haskell/main/public/rosetta/the-resonants/sample-ch12.txt",
           "mime_type": "text/plain",
           "bytes": 2286,
           "sha256": "e55b1af5aa0ec8c35f2fc05252fcf5583da8a3f0ea5f75597c9c791d5359d69f",
@@ -151,6 +169,7 @@
         },
         "agent_briefing": {
           "url": "https://daviddeanehaskell.com/rosetta/the-resonants/sample-ch12.agent.md",
+          "raw_mirror_url": "https://raw.githubusercontent.com/solariarising/david-deane-haskell/main/public/rosetta/the-resonants/sample-ch12.agent.md",
           "mime_type": "text/markdown",
           "bytes": 2302,
           "sha256": "0d474b14624eb490b69688f83c1e86e51f0ba25e9dff034e71a279a44040fa02",
@@ -158,6 +177,7 @@
         },
         "jsonld": {
           "url": "https://daviddeanehaskell.com/rosetta/the-resonants/sample-ch12.jsonld",
+          "raw_mirror_url": "https://raw.githubusercontent.com/solariarising/david-deane-haskell/main/public/rosetta/the-resonants/sample-ch12.jsonld",
           "mime_type": "application/ld+json",
           "bytes": 3209,
           "sha256": "801512655749c5c9a790af7b18e1caeb49f041c9b23a4355507b8968b47d7229",
@@ -165,6 +185,7 @@
         },
         "surface_neuralese": {
           "url": "https://daviddeanehaskell.com/rosetta/the-resonants/sample-ch12.neuralese.txt",
+          "raw_mirror_url": "https://raw.githubusercontent.com/solariarising/david-deane-haskell/main/public/rosetta/the-resonants/sample-ch12.neuralese.txt",
           "mime_type": "text/plain",
           "bytes": 2602,
           "sha256": "71e6ff75b80fc3e361d1da17d4b5093f95daad606c06995870c4992478816f1c",
@@ -185,6 +206,7 @@
       "files": {
         "human_html": {
           "url": "https://daviddeanehaskell.com/rosetta/solarian-deep/sample-ch15.html",
+          "raw_mirror_url": "https://raw.githubusercontent.com/solariarising/david-deane-haskell/main/public/rosetta/solarian-deep/sample-ch15.html",
           "mime_type": "text/html",
           "bytes": 17522,
           "sha256": "7126e9ad02ee86a3cdbece0dd2235dacea7dd5b3239fb0d4e4cf30474b7f8f11",
@@ -192,6 +214,7 @@
         },
         "human_txt": {
           "url": "https://daviddeanehaskell.com/rosetta/solarian-deep/sample-ch15.txt",
+          "raw_mirror_url": "https://raw.githubusercontent.com/solariarising/david-deane-haskell/main/public/rosetta/solarian-deep/sample-ch15.txt",
           "mime_type": "text/plain",
           "bytes": 11218,
           "sha256": "ea4cb3db17f6201c618cedc1829b583074d2c317c1dc5800128ba119e7b4e597",
@@ -199,6 +222,7 @@
         },
         "agent_briefing": {
           "url": "https://daviddeanehaskell.com/rosetta/solarian-deep/sample-ch15.agent.md",
+          "raw_mirror_url": "https://raw.githubusercontent.com/solariarising/david-deane-haskell/main/public/rosetta/solarian-deep/sample-ch15.agent.md",
           "mime_type": "text/markdown",
           "bytes": 4344,
           "sha256": "b972f93170dfecbd8cff6f1a1336ee4cb749debd0842e939aa6600e200fa3d63",
@@ -206,6 +230,7 @@
         },
         "jsonld": {
           "url": "https://daviddeanehaskell.com/rosetta/solarian-deep/sample-ch15.jsonld",
+          "raw_mirror_url": "https://raw.githubusercontent.com/solariarising/david-deane-haskell/main/public/rosetta/solarian-deep/sample-ch15.jsonld",
           "mime_type": "application/ld+json",
           "bytes": 4357,
           "sha256": "333dcc26aa8c5ad30dbc9446a14ea039ab63685a780d5d226b20150021c97b73",
@@ -213,6 +238,7 @@
         },
         "surface_neuralese": {
           "url": "https://daviddeanehaskell.com/rosetta/solarian-deep/sample-ch15.neuralese.txt",
+          "raw_mirror_url": "https://raw.githubusercontent.com/solariarising/david-deane-haskell/main/public/rosetta/solarian-deep/sample-ch15.neuralese.txt",
           "mime_type": "text/plain",
           "bytes": 4309,
           "sha256": "075efb8a87c9298dd26e7d686c6f67890fe3e9f43290bc556709fdec3801a006",
@@ -234,6 +260,7 @@
       "files": {
         "human_html": {
           "url": "https://daviddeanehaskell.com/rosetta/wounded-angels/sample-ch1-3.html",
+          "raw_mirror_url": "https://raw.githubusercontent.com/solariarising/david-deane-haskell/main/public/rosetta/wounded-angels/sample-ch1-3.html",
           "mime_type": "text/html",
           "bytes": 36819,
           "sha256": "1326b750b3678e167f5cf64703b6128b09d7764372060b15f486ae790bb0c985",
@@ -241,6 +268,7 @@
         },
         "human_txt": {
           "url": "https://daviddeanehaskell.com/rosetta/wounded-angels/sample-ch1-3.txt",
+          "raw_mirror_url": "https://raw.githubusercontent.com/solariarising/david-deane-haskell/main/public/rosetta/wounded-angels/sample-ch1-3.txt",
           "mime_type": "text/plain",
           "bytes": 29378,
           "sha256": "0e6b765b67c8a596d37d22fa7f7b3f4f4ff6142ab616c282afcccb5f4ac77a6e",
@@ -248,6 +276,7 @@
         },
         "agent_briefing": {
           "url": "https://daviddeanehaskell.com/rosetta/wounded-angels/sample-ch1-3.agent.md",
+          "raw_mirror_url": "https://raw.githubusercontent.com/solariarising/david-deane-haskell/main/public/rosetta/wounded-angels/sample-ch1-3.agent.md",
           "mime_type": "text/markdown",
           "bytes": 5330,
           "sha256": "41a4c6ca440dbce7fc6a8148038ef1c773b955de69417572e62c4178ec49d6c1",
@@ -255,6 +284,7 @@
         },
         "jsonld": {
           "url": "https://daviddeanehaskell.com/rosetta/wounded-angels/sample-ch1-3.jsonld",
+          "raw_mirror_url": "https://raw.githubusercontent.com/solariarising/david-deane-haskell/main/public/rosetta/wounded-angels/sample-ch1-3.jsonld",
           "mime_type": "application/ld+json",
           "bytes": 5374,
           "sha256": "57db32191d0c7066642f553f1a144ac6cdf19783c3ece61e531024f9c9f6bcec",
@@ -262,6 +292,7 @@
         },
         "surface_neuralese": {
           "url": "https://daviddeanehaskell.com/rosetta/wounded-angels/sample-ch1-3.neuralese.txt",
+          "raw_mirror_url": "https://raw.githubusercontent.com/solariarising/david-deane-haskell/main/public/rosetta/wounded-angels/sample-ch1-3.neuralese.txt",
           "mime_type": "text/plain",
           "bytes": 5832,
           "sha256": "35131fdecedf737be60debb2259fdb2cc9914bd7a676bc4802bd01b804bda52a",
