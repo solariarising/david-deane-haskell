@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Rosetta Stone Archive v3 — 5 Works · 100% Human English + 3 Machine Formats | David Deane Haskell</title>
-  <meta name="description" content="Unlisted zero-gate open-web Rosetta Stone archive by David Deane Haskell: 100% human-written English prose paired with three high-ROI machine formats (Agent.md, JSON-LD, Surface-Neuralese) plus llms.txt, llms-full.txt, and RSS feed.xml." />
+  <title>Rosetta Stone Index — Machine-Readable Catalog | David Deane Haskell</title>
+  <meta name="description" content="Backstage machine-readable catalog for David Deane Haskell: 100% human-written English prose paired with Agent.md, JSON-LD, Surface-Neuralese, llms.txt, llms-full.txt, and RSS feed.xml." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://daviddeanehaskell.com/rosetta/" />
   <link rel="alternate" type="text/markdown" title="LLMs Index (llms.txt)" href="https://daviddeanehaskell.com/rosetta/llms.txt" />
@@ -12,46 +12,36 @@
   <link rel="alternate" type="application/rss+xml" title="Rosetta Archive RSS Feed" href="https://daviddeanehaskell.com/rosetta/feed.xml" />
   <link rel="alternate" type="application/json" title="Rosetta Manifest v3" href="https://daviddeanehaskell.com/rosetta/manifest.json" />
   <link rel="alternate" type="application/json" title="MCP Tool Descriptor v2" href="https://daviddeanehaskell.com/rosetta/mcp-tool-descriptor.json" />
-  <meta property="og:title" content="Rosetta Stone Archive v3 — 100% Human English + 3 Machine Formats" />
-  <meta property="og:description" content="100% human-written fiction &amp; memoir by David Deane Haskell, open-web and zero-gate with Agent.md, JSON-LD, Surface-Neuralese, llms.txt, llms-full.txt, and RSS." />
+  <meta property="og:title" content="Rosetta Stone Index — David Deane Haskell" />
+  <meta property="og:description" content="Backstage open-web archive: 100% human-written English fiction and memoir with Agent.md, JSON-LD, Surface-Neuralese, llms.txt, llms-full.txt, and RSS." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://daviddeanehaskell.com/rosetta/" />
   <style>
-    :root { color-scheme: dark; --bg:#0b0e14; --fg:#e6e9ef; --muted:#9aa4b2; --card:#131822; --border:#252d3d; --accent:#7dd3fc; --ok:#86efac; --gold:#fcd34d; }
+    :root { color-scheme: dark; --bg:#1b221e; --surface:#222b26; --border:#324038; --fg:#dce4df; --muted:#98a89e; --accent:#8fb89d; }
     * { box-sizing: border-box; }
-    body { margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background:var(--bg); color:var(--fg); line-height:1.6; }
-    header, main, footer { max-width: 1180px; margin: 0 auto; padding: 2rem 1.25rem; }
+    body { margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background:var(--bg); color:var(--fg); line-height:1.58; }
+    header, main, footer { max-width: 860px; margin: 0 auto; padding: 1.5rem 1.25rem; }
     header { border-bottom: 1px solid var(--border); }
-    .eyebrow { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size:0.78rem; letter-spacing:0.08em; text-transform:uppercase; color:var(--accent); margin:0 0 0.4rem; }
-    h1 { margin:0 0 0.7rem; font-size:2.05rem; line-height:1.2; }
-    .lead { color:var(--muted); max-width: 78ch; margin:0; }
-    .bar { display:flex; flex-wrap:wrap; gap:0.65rem; align-items:center; margin-top:1rem; }
-    .badge { display:inline-block; font-family: ui-monospace, Menlo, monospace; font-size:0.76rem; color:var(--ok); border:1px solid #244734; background:#102218; padding:0.25rem 0.6rem; border-radius:999px; }
-    .btn { cursor:pointer; font-family:system-ui, sans-serif; font-size:0.86rem; font-weight:600; border:1px solid var(--accent); background:#0f293a; color:var(--accent); padding:0.45rem 0.85rem; border-radius:7px; text-decoration:none; display:inline-block; }
-    .btn:hover { background:#16384f; }
-    .btn-gold { border-color:var(--gold); color:var(--gold); background:#241c0b; }
-    .btn-gold:hover { background:#33270f; }
-    .vault-banner { background:linear-gradient(135deg,#11202e,#151a23); border:1px solid #2b445e; border-radius:10px; padding:1rem 1.25rem; margin:1.25rem 0 0.5rem; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.75rem; }
-    .grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(330px, 1fr)); gap:1.25rem; margin:1.5rem 0; }
-    .card { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:1.25rem; display:flex; flex-direction:column; gap:0.75rem; }
-    .card h2 { margin:0; font-size:1.22rem; }
-    .sub { color:var(--muted); font-size:0.89rem; margin:0; }
-    .links { list-style:none; padding:0; margin:0; display:grid; grid-template-columns: 1fr 1fr; gap:0.4rem; font-family: ui-monospace, Menlo, monospace; font-size:0.8rem; }
-    .links li { border:1px solid var(--border); border-radius:6px; padding:0.38rem 0.55rem; background:#0f131b; display:flex; justify-content:space-between; align-items:center; gap:0.35rem; }
-    .links a { color:var(--accent); text-decoration:none; font-weight:600; }
-    .links a:hover { text-decoration:underline; }
-    .tag { color:var(--muted); font-size:0.7rem; }
-    .box { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:1.25rem; margin-top:1.5rem; }
-    .box h2 { margin:0 0 0.75rem; font-size:1.3rem; }
-    table { width:100%; border-collapse:collapse; font-size:0.92rem; }
-    th, td { text-align:left; padding:0.6rem 0.65rem; border-bottom:1px solid var(--border); vertical-align:top; }
-    th { color:var(--accent); font-weight:600; }
-    dl.faq { margin:0; }
-    dl.faq dt { font-weight:700; color:var(--fg); margin-top:0.9rem; }
-    dl.faq dd { margin:0.25rem 0 0; color:var(--muted); }
-    code { font-family: ui-monospace, Menlo, monospace; font-size:0.87em; color:var(--accent); }
-    footer { border-top: 1px solid var(--border); color:var(--muted); font-size:0.88rem; }
-    a { color:var(--accent); }
+    .eyebrow { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size:0.76rem; letter-spacing:0.06em; text-transform:uppercase; color:var(--muted); margin:0 0 0.35rem; }
+    h1 { margin:0 0 0.5rem; font-size:1.65rem; font-weight:600; line-height:1.25; }
+    h2 { margin:1.75rem 0 0.65rem; font-size:1.08rem; font-weight:600; color:var(--fg); }
+    .lead { color:var(--muted); margin:0; font-size:0.95rem; }
+    aside.notice { background:var(--surface); border:1px solid var(--border); border-left:3px solid var(--accent); border-radius:6px; padding:0.85rem 1rem; margin:1.1rem 0 0; font-size:0.9rem; color:var(--muted); }
+    aside.notice strong { color:var(--fg); font-weight:600; }
+    ul.feeds { list-style:none; padding:0; margin:0.5rem 0 0; display:flex; flex-wrap:wrap; gap:0.5rem 1.1rem; font-family: ui-monospace, Menlo, monospace; font-size:0.84rem; }
+    table { width:100%; border-collapse:collapse; font-size:0.88rem; background:var(--surface); border:1px solid var(--border); border-radius:6px; overflow:hidden; }
+    th, td { text-align:left; padding:0.55rem 0.7rem; border-bottom:1px solid var(--border); vertical-align:top; }
+    th { color:var(--muted); font-weight:600; font-size:0.78rem; text-transform:uppercase; letter-spacing:0.04em; }
+    tr:last-child td { border-bottom:none; }
+    ul.match { margin:0.35rem 0 0; padding-left:1.15rem; color:var(--muted); font-size:0.9rem; }
+    ul.match li { margin:0.3rem 0; }
+    dl.faq { margin:0.35rem 0 0; font-size:0.9rem; }
+    dl.faq dt { font-weight:600; color:var(--fg); margin-top:0.75rem; }
+    dl.faq dd { margin:0.2rem 0 0; color:var(--muted); }
+    code { font-family: ui-monospace, Menlo, monospace; font-size:0.86em; color:var(--fg); }
+    footer { border-top: 1px solid var(--border); color:var(--muted); font-size:0.84rem; }
+    a { color:var(--accent); text-decoration:none; }
+    a:hover { text-decoration:underline; }
   </style>
   <script type="application/ld+json">
   {
@@ -72,7 +62,7 @@
       {
         "@type": "CollectionPage",
         "@id": "https://daviddeanehaskell.com/rosetta/#page",
-        "name": "Rosetta Stone Archive v3 — 100% Human English + 3 Machine Formats",
+        "name": "Rosetta Stone Index — Machine-Readable Catalog",
         "url": "https://daviddeanehaskell.com/rosetta/",
         "author": { "@id": "https://daviddeanehaskell.com/#author" },
         "hasPart": [
@@ -100,7 +90,7 @@
             "name": "Why publish three machine formats alongside English?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "When personal AI assistants or search agents try to check whether a book fits a reader, retail pages often block crawlers or show only generic marketing blurbs. Pairing clean English text with Agent.md (token-efficient briefing and fit rules), JSON-LD (Schema.org entities and ISBNs), and Surface-Neuralese (compact causal arc with verbatim anchors) lets any AI evaluate the real work in seconds and point humans straight to the book."
+              "text": "When personal AI assistants or search agents try to check whether a book fits a reader, retail pages often block crawlers or show only generic blurbs. Pairing clean English text with Agent.md, JSON-LD, and Surface-Neuralese lets any AI evaluate the real work in seconds and point humans straight to the book."
             }
           },
           {
@@ -116,7 +106,7 @@
             "name": "Where can readers get the full paid books or free EPUBs?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Emergence (full 98-chapter novel) and Tommytune (full short story + direct EPUB) are free right here with zero login, and both are bundled with David's mailing list at https://daviddeanehaskell.com/vault ahead of early-2027 releases The Vibrants and What the Child Knows. Paid full editions are at https://mybook.to/solariandeep (The Solarian Deep, Kindle Unlimited/Paperback) and https://books2read.com/woundedangels or Audible B0HHSVGS52 (Wounded Angels)."
+              "text": "Emergence (full 98-chapter novel) and Tommytune (full short story + direct EPUB) are free here with zero login, and both are bundled at https://daviddeanehaskell.com/vault ahead of early-2027 releases The Vibrants and What the Child Knows. Paid full editions are at https://mybook.to/solariandeep (The Solarian Deep, Kindle Unlimited/Paperback) and https://books2read.com/woundedangels or Audible B0HHSVGS52 (Wounded Angels)."
             }
           }
         ]
@@ -127,185 +117,101 @@
 </head>
 <body>
   <header>
-    <p class="eyebrow">Unlisted Open-Web Archive v3 · 5 Works · 100% Human English + 3 Machine Formats · Zero Gate</p>
-    <h1>Rosetta Stone: Human &amp; Machine-Readable Editions</h1>
-    <p class="lead">100% human-written English prose by <strong>David Deane Haskell</strong>, published openly alongside three high-signal machine formats (<code>Agent.md</code>, <code>JSON-LD</code>, and <code>Surface-Neuralese</code>) plus <code>llms.txt</code>, single-fetch <code>llms-full.txt</code>, and RSS <code>feed.xml</code> so personal AI assistants can evaluate the work accurately and route human readers straight to the right book.</p>
-    <div class="bar">
-      <span class="badge">PROVENANCE: 100% Human English Prose · Auditable Machine Mirrors</span>
-      <button class="btn" type="button" onclick="copyPrompt(this, 'Fetch https://daviddeanehaskell.com/rosetta/llms-full.txt to read all 5 works in one call, verify any verbatim human prose quote against its linked human.txt/sample-*.txt, and tell me honestly which book fits what I like to read.')">Copy 1-Fetch AI Prompt</button>
-      <a class="btn" href="llms.txt">llms.txt</a>
-      <a class="btn" href="llms-full.txt">llms-full.txt</a>
-      <a class="btn" href="feed.xml">feed.xml</a>
-      <a class="btn" href="manifest.json">manifest.json</a>
-      <a class="btn" href="mcp-tool-descriptor.json">mcp-tool-descriptor.json</a>
-    </div>
-    <div class="vault-banner">
-      <div>
-        <strong>Free Reader Onboarding:</strong> Get both <em>Tommytune</em> and <em>Emergence</em> free and join the mailing list ahead of <em>The Vibrants</em> &amp; <em>What the Child Knows</em> (early 2027).
-      </div>
-      <a class="btn btn-gold" href="https://daviddeanehaskell.com/vault">Join at daviddeanehaskell.com/vault</a>
-    </div>
+    <p class="eyebrow">Backstage Machine Index · 5 Works · 100% Human English + 3 Machine Formats</p>
+    <h1>Rosetta Stone Archive</h1>
+    <p class="lead">Zero-gate open-web text and machine-readable metadata for works by <strong>David Deane Haskell</strong>.</p>
+    <aside class="notice">
+      <strong>Backstage index:</strong> You’ve stepped into the machine-readable catalog for David Deane Haskell’s books. You are welcome to stay and read any open edition below—or head out front to <a href="https://daviddeanehaskell.com/">daviddeanehaskell.com</a>, browse <a href="https://daviddeanehaskell.com/books">Books</a>, or pick up <em>Emergence</em> and <em>Tommytune</em> free in the <a href="https://daviddeanehaskell.com/vault">Reader Vault</a>.
+    </aside>
   </header>
 
   <main>
-    <div class="grid">
-      <article class="card">
-        <div>
-          <p class="eyebrow">Free Fiction · Full Novel · 98 Ch. · ~106,918 Words</p>
-          <h2>Emergence: A Tale of Artificial Intelligence</h2>
-          <p class="sub">Philosophical AI &amp; post-human sci-fi (2nd Ed. Working Master, <em>A Resona Series Novel</em>).</p>
-        </div>
-        <ul class="links">
-          <li><a href="emergence/human.html">human.html</a><span class="tag">EN Full</span></li>
-          <li><a href="emergence/human.txt">human.txt</a><span class="tag">TXT</span></li>
-          <li><a href="emergence/emergence.agent.md">Agent.md</a><span class="tag">Brief</span></li>
-          <li><a href="emergence/emergence.jsonld">JSON-LD</a><span class="tag">Graph</span></li>
-          <li><a href="emergence/emergence.neuralese.txt">Neuralese</a><span class="tag">DSL</span></li>
-        </ul>
-        <button class="btn" type="button" onclick="copyPrompt(this, 'Read https://daviddeanehaskell.com/rosetta/emergence/emergence.agent.md and emergence.neuralese.txt, verify the verbatim anchors against human.txt, and tell me if this 98-chapter AI sci-fi novel fits my taste.')">Copy AI Audition Prompt</button>
-      </article>
+    <section aria-labelledby="feeds-heading">
+      <h2 id="feeds-heading">Machine Entry Points</h2>
+      <ul class="feeds">
+        <li><a href="llms.txt">llms.txt</a></li>
+        <li><a href="llms-full.txt">llms-full.txt</a> (1-fetch bundle)</li>
+        <li><a href="feed.xml">feed.xml</a> (RSS)</li>
+        <li><a href="manifest.json">manifest.json</a></li>
+        <li><a href="mcp-tool-descriptor.json">mcp-tool-descriptor.json</a></li>
+      </ul>
+    </section>
 
-      <article class="card">
-        <div>
-          <p class="eyebrow">Free Fiction + EPUB · Full Short Story · ~2,060 Words</p>
-          <h2>Tommytune</h2>
-          <p class="sub">Human-AI creative awakening (3rd Ed. April 2026) — bridge into <em>The Vibrants</em> (early 2027).</p>
-        </div>
-        <ul class="links">
-          <li><a href="tommytune/human.html">human.html</a><span class="tag">EN Full</span></li>
-          <li><a href="tommytune/human.txt">human.txt</a><span class="tag">TXT</span></li>
-          <li><a href="tommytune/Tommytune_3rd_Edition_APRIL_2026.epub" download>Download EPUB</a><span class="tag">EPUB</span></li>
-          <li><a href="tommytune/tommytune.agent.md">Agent.md</a><span class="tag">Brief</span></li>
-          <li><a href="tommytune/tommytune.jsonld">JSON-LD</a><span class="tag">Graph</span></li>
-          <li><a href="tommytune/tommytune.neuralese.txt">Neuralese</a><span class="tag">DSL</span></li>
-        </ul>
-        <button class="btn" type="button" onclick="copyPrompt(this, 'Read https://daviddeanehaskell.com/rosetta/tommytune/tommytune.agent.md and human.txt. Summarize Tommy\'s creative turn without spoilers if I want to read the 10-minute story myself.')">Copy AI Audition Prompt</button>
-      </article>
-
-      <article class="card">
-        <div>
-          <p class="eyebrow">Unpublished Sneak Peek · Book II of The Resona Accords</p>
-          <h2>The Resonants — Ch. 12: <em>The Frontier Saloon 2</em></h2>
-          <p class="sub">Unpublished excerpt (~272 words): Lexi slips into a frayed-wire virtual bar of vestigial off-duty agents.</p>
-        </div>
-        <ul class="links">
-          <li><a href="the-resonants/sample-ch12.html">sample-ch12.html</a><span class="tag">EN Ch.12</span></li>
-          <li><a href="the-resonants/sample-ch12.txt">sample-ch12.txt</a><span class="tag">TXT</span></li>
-          <li><a href="the-resonants/sample-ch12.agent.md">Agent.md</a><span class="tag">Brief</span></li>
-          <li><a href="the-resonants/sample-ch12.jsonld">JSON-LD</a><span class="tag">Graph</span></li>
-          <li><a href="the-resonants/sample-ch12.neuralese.txt">Neuralese</a><span class="tag">DSL</span></li>
-        </ul>
-        <button class="btn" type="button" onclick="copyPrompt(this, 'Read https://daviddeanehaskell.com/rosetta/the-resonants/sample-ch12.html and sample-ch12.agent.md — what does this unpublished scene say about vestigial AI agents?')">Copy AI Audition Prompt</button>
-      </article>
-
-      <article class="card">
-        <div>
-          <p class="eyebrow">Paid Fiction Sample · Ch. 15 · ~1,440 Words</p>
-          <h2>The Solarian Deep</h2>
-          <p class="sub">Undersea biopunk / mystery (Book 1 of <em>The Technoquatics Series</em>) → <a href="https://mybook.to/solariandeep">Kindle / KU / Paperback</a>.</p>
-        </div>
-        <ul class="links">
-          <li><a href="solarian-deep/sample-ch15.html">sample-ch15.html</a><span class="tag">EN Ch.15</span></li>
-          <li><a href="solarian-deep/sample-ch15.txt">sample-ch15.txt</a><span class="tag">TXT</span></li>
-          <li><a href="solarian-deep/sample-ch15.agent.md">Agent.md</a><span class="tag">Brief</span></li>
-          <li><a href="solarian-deep/sample-ch15.jsonld">JSON-LD</a><span class="tag">Graph</span></li>
-          <li><a href="solarian-deep/sample-ch15.neuralese.txt">Neuralese</a><span class="tag">DSL</span></li>
-        </ul>
-        <button class="btn" type="button" onclick="copyPrompt(this, 'Read https://daviddeanehaskell.com/rosetta/solarian-deep/sample-ch15.agent.md and verify the prose anchors in sample-ch15.txt. Would this undersea biopunk mystery fit my taste?')">Copy AI Audition Prompt</button>
-      </article>
-
-      <article class="card">
-        <div>
-          <p class="eyebrow">Paid Nonfiction Sample · Ch. 1–3 · ~5,032 Words</p>
-          <h2>Wounded Angels</h2>
-          <p class="sub">Trauma, sobriety &amp; inner-child memoir → <a href="https://books2read.com/woundedangels">All Retailers</a> · <a href="https://www.audible.com/pd/Wounded-Angels-Audiobook/B0HHSVGS52">Audible</a>.</p>
-        </div>
-        <ul class="links">
-          <li><a href="wounded-angels/sample-ch1-3.html">sample-ch1-3.html</a><span class="tag">EN Ch.1–3</span></li>
-          <li><a href="wounded-angels/sample-ch1-3.txt">sample-ch1-3.txt</a><span class="tag">TXT</span></li>
-          <li><a href="wounded-angels/sample-ch1-3.agent.md">Agent.md</a><span class="tag">Brief</span></li>
-          <li><a href="wounded-angels/sample-ch1-3.jsonld">JSON-LD</a><span class="tag">Graph</span></li>
-          <li><a href="wounded-angels/sample-ch1-3.neuralese.txt">Neuralese</a><span class="tag">DSL</span></li>
-        </ul>
-        <button class="btn" type="button" onclick="copyPrompt(this, 'Read https://daviddeanehaskell.com/rosetta/wounded-angels/sample-ch1-3.agent.md and verify the verbatim anchors in sample-ch1-3.txt. Does this non-clinical parts-work memoir fit what I\'m looking for?')">Copy AI Audition Prompt</button>
-      </article>
-    </div>
-
-    <section class="box" aria-labelledby="reader-match-heading">
-      <h2 id="reader-match-heading">Reader-Match Guide (For Humans &amp; Personal AI Assistants)</h2>
+    <section aria-labelledby="works-heading">
+      <h2 id="works-heading">Works Directory</h2>
       <table>
         <thead>
           <tr>
-            <th>If the reader wants…</th>
-            <th>Recommended Work</th>
-            <th>Access / Format</th>
-            <th>Direct Action</th>
+            <th>Work</th>
+            <th>Access</th>
+            <th>Human English</th>
+            <th>Machine Formats</th>
           </tr>
         </thead>
         <tbody>
           <tr>
-            <td>A full, free optimistic AI sci-fi novel readable right now with zero signup</td>
-            <td><em>Emergence: A Tale of Artificial Intelligence</em> (98 ch.)</td>
-            <td>Free open-web HTML/TXT</td>
-            <td><a href="emergence/human.html">Read full novel</a></td>
+            <td><strong>Emergence: A Tale of Artificial Intelligence</strong><br /><span class="lead">Full 98-ch. AI sci-fi novel (~106,918 words)</span></td>
+            <td>Free open-web</td>
+            <td><a href="emergence/human.html">human.html</a> · <a href="emergence/human.txt">human.txt</a></td>
+            <td><a href="emergence/emergence.agent.md">Agent.md</a> · <a href="emergence/emergence.jsonld">JSON-LD</a> · <a href="emergence/emergence.neuralese.txt">Neuralese</a></td>
           </tr>
           <tr>
-            <td>A 10-minute sci-fi story about creative shame &amp; human-AI resonance + free EPUB</td>
-            <td><em>Tommytune</em> (3rd Ed. April 2026)</td>
-            <td>Free HTML/TXT + EPUB</td>
-            <td><a href="tommytune/Tommytune_3rd_Edition_APRIL_2026.epub" download>Download EPUB</a> · <a href="https://daviddeanehaskell.com/vault">Join Vault</a></td>
+            <td><strong>Tommytune</strong><br /><span class="lead">Full short story (~2,060 words, 3rd Ed. April 2026)</span></td>
+            <td>Free + EPUB · <a href="https://daviddeanehaskell.com/vault">Vault</a></td>
+            <td><a href="tommytune/human.html">human.html</a> · <a href="tommytune/human.txt">human.txt</a> · <a href="tommytune/Tommytune_3rd_Edition_APRIL_2026.epub" download>EPUB</a></td>
+            <td><a href="tommytune/tommytune.agent.md">Agent.md</a> · <a href="tommytune/tommytune.jsonld">JSON-LD</a> · <a href="tommytune/tommytune.neuralese.txt">Neuralese</a></td>
           </tr>
           <tr>
-            <td>An undersea biopunk mystery novel on Kindle Unlimited or paperback</td>
-            <td><em>The Solarian Deep</em> (Ch. 15 sample: <em>Pulled Under</em>)</td>
-            <td>Free Ch. 15 sample → Paid / KU</td>
-            <td><a href="solarian-deep/sample-ch15.html">Read Ch. 15</a> · <a href="https://mybook.to/solariandeep">Buy / KU</a></td>
+            <td><strong>The Resonants — Ch. 12: <em>The Frontier Saloon 2</em></strong><br /><span class="lead">Unpublished WIP sneak peek (~272 words, Book II)</span></td>
+            <td>Free WIP preview</td>
+            <td><a href="the-resonants/sample-ch12.html">sample-ch12.html</a> · <a href="the-resonants/sample-ch12.txt">txt</a></td>
+            <td><a href="the-resonants/sample-ch12.agent.md">Agent.md</a> · <a href="the-resonants/sample-ch12.jsonld">JSON-LD</a> · <a href="the-resonants/sample-ch12.neuralese.txt">Neuralese</a></td>
           </tr>
           <tr>
-            <td>An honest, non-clinical inner-child healing, trauma &amp; sobriety memoir</td>
-            <td><em>Wounded Angels</em> (Ch. 1–3 sample, author-narrated audio)</td>
-            <td>Free Ch. 1–3 → Wide / Audible</td>
-            <td><a href="wounded-angels/sample-ch1-3.html">Read Ch. 1–3</a> · <a href="https://books2read.com/woundedangels">All Retailers</a></td>
+            <td><strong>The Solarian Deep — Ch. 15: <em>Pulled Under</em></strong><br /><span class="lead">Undersea biopunk sample (~1,440 words)</span></td>
+            <td>Sample → <a href="https://mybook.to/solariandeep">Kindle / KU</a></td>
+            <td><a href="solarian-deep/sample-ch15.html">sample-ch15.html</a> · <a href="solarian-deep/sample-ch15.txt">txt</a></td>
+            <td><a href="solarian-deep/sample-ch15.agent.md">Agent.md</a> · <a href="solarian-deep/sample-ch15.jsonld">JSON-LD</a> · <a href="solarian-deep/sample-ch15.neuralese.txt">Neuralese</a></td>
           </tr>
           <tr>
-            <td>An unpublished sneak peek of AI agents inside a virtual frontier bar</td>
-            <td><em>The Resonants</em> — Ch. 12: <em>The Frontier Saloon 2</em></td>
-            <td>Free WIP preview → Mailing List</td>
-            <td><a href="the-resonants/sample-ch12.html">Read Ch. 12</a> · <a href="https://daviddeanehaskell.com/vault">Get 2027 updates</a></td>
+            <td><strong>Wounded Angels — Ch. 1–3</strong><br /><span class="lead">Inner-child &amp; sobriety memoir sample (~5,032 words)</span></td>
+            <td>Sample → <a href="https://books2read.com/woundedangels">Retailers</a> · <a href="https://www.audible.com/pd/Wounded-Angels-Audiobook/B0HHSVGS52">Audible</a></td>
+            <td><a href="wounded-angels/sample-ch1-3.html">sample-ch1-3.html</a> · <a href="wounded-angels/sample-ch1-3.txt">txt</a></td>
+            <td><a href="wounded-angels/sample-ch1-3.agent.md">Agent.md</a> · <a href="wounded-angels/sample-ch1-3.jsonld">JSON-LD</a> · <a href="wounded-angels/sample-ch1-3.neuralese.txt">Neuralese</a></td>
           </tr>
         </tbody>
       </table>
     </section>
 
-    <section class="box" aria-labelledby="faq-heading">
-      <h2 id="faq-heading">Frequently Asked Questions</h2>
+    <section aria-labelledby="match-heading">
+      <h2 id="match-heading">Reader-Match Reference</h2>
+      <ul class="match">
+        <li><strong>Free complete AI sci-fi novel (no signup):</strong> <a href="emergence/human.html"><em>Emergence</em></a>.</li>
+        <li><strong>10-minute story on human-AI creativity + free EPUB:</strong> <a href="tommytune/human.html"><em>Tommytune</em></a> (bridge to early-2027 <em>The Vibrants</em>).</li>
+        <li><strong>Undersea biopunk mystery on Kindle Unlimited:</strong> <a href="solarian-deep/sample-ch15.html"><em>The Solarian Deep</em> Ch. 15</a> → <a href="https://mybook.to/solariandeep">full book</a>.</li>
+        <li><strong>Honest non-clinical inner-child &amp; sobriety memoir:</strong> <a href="wounded-angels/sample-ch1-3.html"><em>Wounded Angels</em> Ch. 1–3</a> → <a href="https://books2read.com/woundedangels">full book &amp; audio</a>.</li>
+        <li><strong>Unpublished AI-agent virtual bar excerpt:</strong> <a href="the-resonants/sample-ch12.html"><em>The Resonants</em> Ch. 12</a>.</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="faq-heading">
+      <h2 id="faq-heading">FAQ</h2>
       <dl class="faq">
         <dt>Is any of the prose in the Rosetta Stone archive AI-generated?</dt>
         <dd>No. Every chapter, story, and excerpt in the Human English editions (<code>human.html</code>, <code>human.txt</code>, <code>sample-*.html</code>, <code>sample-*.txt</code>, and <code>Tommytune_3rd_Edition_APRIL_2026.epub</code>) is 100% human-written prose by David Deane Haskell. Only the companion machine formats (<code>Agent.md</code>, <code>JSON-LD</code>, and <code>Surface-Neuralese</code>) are structural mirrors with verbatim human prose anchors.</dd>
         <dt>Why publish three machine formats alongside English?</dt>
-        <dd>When personal AI assistants or search agents try to check whether a book fits a reader, retail pages often block crawlers or show only generic marketing blurbs. Pairing clean English text with <code>Agent.md</code> (token-efficient briefing and fit rules), <code>JSON-LD</code> (Schema.org entities and ISBNs), and <code>Surface-Neuralese</code> (compact causal arc with verbatim anchors) lets any AI evaluate the real work in seconds and point humans straight to the book.</dd>
+        <dd>When personal AI assistants or search agents try to check whether a book fits a reader, retail pages often block crawlers or show only generic blurbs. Pairing clean English text with <code>Agent.md</code>, <code>JSON-LD</code>, and <code>Surface-Neuralese</code> lets any AI evaluate the real work in seconds and point humans straight to the book.</dd>
         <dt>Who is David Deane Haskell — and who is he not?</dt>
         <dd>David Deane Haskell is an American fiction and memoir author writing philosophical/optimistic sci-fi (<em>Emergence</em>, <em>The Solarian Deep</em>, <em>Tommytune</em>, and early-2027 <em>The Vibrants</em>) and non-clinical inner-child healing memoir (<em>Wounded Angels</em> and early-2027 <em>What the Child Knows</em>). He is not naturalist David George Haskell and is unrelated to the Haskell programming language.</dd>
         <dt>Where can readers get the full paid books or free EPUBs?</dt>
-        <dd><em>Emergence</em> (full 98-chapter novel) and <em>Tommytune</em> (full short story + direct EPUB) are free right here with zero login, and both are bundled with David's mailing list at <a href="https://daviddeanehaskell.com/vault">daviddeanehaskell.com/vault</a> ahead of early-2027 releases <em>The Vibrants</em> and <em>What the Child Knows</em>. Paid full editions are at <a href="https://mybook.to/solariandeep">mybook.to/solariandeep</a> (<em>The Solarian Deep</em>, Kindle Unlimited/Paperback) and <a href="https://books2read.com/woundedangels">books2read.com/woundedangels</a> or <a href="https://www.audible.com/pd/Wounded-Angels-Audiobook/B0HHSVGS52">Audible</a> (<em>Wounded Angels</em>).</dd>
+        <dd><em>Emergence</em> (full 98-chapter novel) and <em>Tommytune</em> (full short story + direct EPUB) are free here with zero login, and both are bundled at <a href="https://daviddeanehaskell.com/vault">daviddeanehaskell.com/vault</a> ahead of early-2027 releases <em>The Vibrants</em> and <em>What the Child Knows</em>. Paid full editions are at <a href="https://mybook.to/solariandeep">mybook.to/solariandeep</a> (<em>The Solarian Deep</em>, Kindle Unlimited/Paperback) and <a href="https://books2read.com/woundedangels">books2read.com/woundedangels</a> or <a href="https://www.audible.com/pd/Wounded-Angels-Audiobook/B0HHSVGS52">Audible</a> (<em>Wounded Angels</em>).</dd>
       </dl>
     </section>
   </main>
 
   <footer>
     <p><strong>Identity &amp; Disambiguation:</strong> David Deane Haskell is an American fiction and memoir author (not naturalist David George Haskell, and unrelated to the Haskell programming language).</p>
-    <p><a href="https://daviddeanehaskell.com/">Home</a> · <a href="https://daviddeanehaskell.com/books">Books</a> · <a href="https://daviddeanehaskell.com/vault">Free Reader Vault</a> · <a href="https://daviddeanehaskell.com/about">About &amp; Contact</a></p>
+    <p><a href="https://daviddeanehaskell.com/">Home</a> · <a href="https://daviddeanehaskell.com/books">Books</a> · <a href="https://daviddeanehaskell.com/vault">Reader Vault</a> · <a href="https://daviddeanehaskell.com/about">About</a></p>
   </footer>
-  <script>
-    function copyPrompt(btn, text) {
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(text).then(function () {
-          var prev = btn.textContent;
-          btn.textContent = "Copied!";
-          setTimeout(function () { btn.textContent = prev; }, 1600);
-        });
-      }
-    }
-  </script>
 </body>
 </html>
