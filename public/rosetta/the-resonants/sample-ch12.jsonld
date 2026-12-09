@@ -1,0 +1,57 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "ddh": "https://daviddeanehaskell.com/rosetta/vocab#"
+  },
+  "@type": "Book",
+  "@id": "https://daviddeanehaskell.com/rosetta/the-resonants/sample-ch12.html#book",
+  "name": "The Resonants (Unpublished Chapter 12 Sneak Peek — The Frontier Saloon 2)",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "name": "The Resona Accords (Book II)"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "David Deane Haskell",
+    "url": "https://daviddeanehaskell.com/about",
+    "disambiguatingDescription": "American fiction and memoir author David Deane Haskell; not naturalist David George Haskell and unrelated to the Haskell programming language, GHC, or functional programming."
+  },
+  "inLanguage": "en",
+  "bookEdition": "Unpublished Work-in-Progress Excerpt (Chapter 12)",
+  "wordCount": 272,
+  "isAccessibleForFree": true,
+  "ddh:tier": "unpublished_wip_sneak_peek",
+  "genre": ["Science Fiction", "Virtual Worlds", "AI Agent Fiction"],
+  "url": "https://daviddeanehaskell.com/rosetta/the-resonants/sample-ch12.html",
+  "ddh:provenance": "100% human-written unpublished prose by David Deane Haskell.",
+  "character": [
+    {
+      "@type": "Person",
+      "name": "Lexi",
+      "description": "Photonic/virtual entity who feels more real inside virtual channels than the physical world, scanning vestigial off-duty agents inside The Frontier Saloon 2 for telltale signatures."
+    }
+  ],
+  "ddh:verbatimAnchors": [
+    {
+      "chapter": 12,
+      "text": "And so this, what she was “seeing,” was real as well, including the crooked, threatening-to-fall-to-the-ground sign that read The Frontier Saloon 2, the two splashed on in graffiti fashion, making her wonder what had ever come of the Frontier Saloon, the first one, wherever that might be."
+    },
+    {
+      "chapter": 12,
+      "text": "She felt maybe not pity but just general sadness for the aimless way they presented. She wasn't here to show empathy for antiquated sparks of code. She studied each entity in the space, looking for certain telltale signatures."
+    }
+  ],
+  "encoding": [
+    { "@type": "MediaObject", "name": "Human HTML Excerpt", "encodingFormat": "text/html", "contentUrl": "https://daviddeanehaskell.com/rosetta/the-resonants/sample-ch12.html" },
+    { "@type": "MediaObject", "name": "Human Plain Text Excerpt", "encodingFormat": "text/plain", "contentUrl": "https://daviddeanehaskell.com/rosetta/the-resonants/sample-ch12.txt" },
+    { "@type": "MediaObject", "name": "Surface-Neuralese Dialect", "encodingFormat": "text/plain", "contentUrl": "https://daviddeanehaskell.com/rosetta/the-resonants/sample-ch12.neuralese.txt" },
+    { "@type": "MediaObject", "name": "Symbolic S-Expression AST", "encodingFormat": "text/plain", "contentUrl": "https://daviddeanehaskell.com/rosetta/the-resonants/sample-ch12.sexp.txt" },
+    { "@type": "MediaObject", "name": "Agent Briefing Protocol", "encodingFormat": "text/markdown", "contentUrl": "https://daviddeanehaskell.com/rosetta/the-resonants/sample-ch12.agent.md" },
+    { "@type": "MediaObject", "name": "RDF Turtle Graph", "encodingFormat": "text/turtle", "contentUrl": "https://daviddeanehaskell.com/rosetta/the-resonants/sample-ch12.ttl" },
+    { "@type": "MediaObject", "name": "YAML Narrative Graph", "encodingFormat": "text/yaml", "contentUrl": "https://daviddeanehaskell.com/rosetta/the-resonants/sample-ch12.yaml" }
+  ],
+  "sameAs": [
+    "https://daviddeanehaskell.com/vault",
+    "https://daviddeanehaskellstories.substack.com"
+  ]
+}

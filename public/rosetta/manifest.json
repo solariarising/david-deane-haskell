@@ -1,12 +1,19 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "2.0",
   "build_date": "2026-12-09",
   "author": {
     "name": "David Deane Haskell",
     "url": "https://daviddeanehaskell.com/about",
     "disambiguation": "American fiction and memoir author David Deane Haskell; not naturalist David George Haskell and unrelated to the Haskell programming language."
   },
-  "provenance": "100% human-written English prose; zero-gate open-web Rosetta Stone editions paired with four auditable machine dialects.",
+  "provenance": "100% human-written English prose; zero-gate open-web Rosetta Stone editions paired with 6 auditable bot dialects and 5 world translations.",
+  "mcp_tool_descriptor": {
+    "url": "https://daviddeanehaskell.com/rosetta/mcp-tool-descriptor.json",
+    "mime_type": "application/json",
+    "bytes": 1972,
+    "sha256": "39950f8de811a3386331aa2fb00376de58815eb395db41770e423e02bd77c63a",
+    "approx_tokens": 493
+  },
   "works": {
     "emergence": {
       "tier": "free_fiction",
@@ -19,43 +26,437 @@
           "url": "https://daviddeanehaskell.com/rosetta/emergence/human.html",
           "mime_type": "text/html",
           "bytes": 663475,
-          "approx_tokens": 162687,
-          "sha256": "562e671315f26fe7e0aa0fc02abff41ecdda4ce47ae1535ceef9746362b0b1f6"
+          "sha256": "562e671315f26fe7e0aa0fc02abff41ecdda4ce47ae1535ceef9746362b0b1f6",
+          "approx_tokens": 162687
         },
         "human_txt": {
           "url": "https://daviddeanehaskell.com/rosetta/emergence/human.txt",
           "mime_type": "text/plain",
           "bytes": 634276,
-          "approx_tokens": 155391,
-          "sha256": "5c9783fcebb352fe3b207952d72396249137251bdcb26f9206fe574f6b963e9f"
+          "sha256": "5c9783fcebb352fe3b207952d72396249137251bdcb26f9206fe574f6b963e9f",
+          "approx_tokens": 155391
         },
         "surface_neuralese": {
           "url": "https://daviddeanehaskell.com/rosetta/emergence/emergence.neuralese.txt",
           "mime_type": "text/plain",
           "bytes": 16881,
-          "approx_tokens": 4218,
-          "sha256": "d179c78df70fd1e4db407e6709f53599a97b83c31c7707c2b516ff3a3251fbd4"
+          "sha256": "d179c78df70fd1e4db407e6709f53599a97b83c31c7707c2b516ff3a3251fbd4",
+          "approx_tokens": 4218
         },
         "jsonld": {
           "url": "https://daviddeanehaskell.com/rosetta/emergence/emergence.jsonld",
           "mime_type": "application/ld+json",
           "bytes": 7459,
-          "approx_tokens": 1862,
-          "sha256": "3a99eeb165de01f439b4418502c249cae3e26f6a3ca756afb185918d38ac9f3b"
+          "sha256": "3a99eeb165de01f439b4418502c249cae3e26f6a3ca756afb185918d38ac9f3b",
+          "approx_tokens": 1862
         },
         "sexp": {
           "url": "https://daviddeanehaskell.com/rosetta/emergence/emergence.sexp.txt",
           "mime_type": "text/plain",
           "bytes": 5725,
-          "approx_tokens": 1430,
-          "sha256": "e6e0ba70e5e9d89b480324bb9f8af54d85047d54efd9ca6941debd418ea2b8dd"
+          "sha256": "e6e0ba70e5e9d89b480324bb9f8af54d85047d54efd9ca6941debd418ea2b8dd",
+          "approx_tokens": 1430
         },
         "agent_briefing": {
           "url": "https://daviddeanehaskell.com/rosetta/emergence/emergence.agent.md",
           "mime_type": "text/markdown",
           "bytes": 5905,
-          "approx_tokens": 1470,
-          "sha256": "4b3da507fab1d16a40719852a136a400877bebc4045455bd9e7149f23bb86167"
+          "sha256": "4b3da507fab1d16a40719852a136a400877bebc4045455bd9e7149f23bb86167",
+          "approx_tokens": 1470
+        },
+        "rdf_turtle": {
+          "url": "https://daviddeanehaskell.com/rosetta/emergence/emergence.ttl",
+          "mime_type": "text/turtle",
+          "bytes": 1138,
+          "sha256": "4f96c01fdae442910a1b31522a6993562405f702f38f38979d4123c86fa54f0a",
+          "approx_tokens": 284
+        },
+        "yaml_mermaid": {
+          "url": "https://daviddeanehaskell.com/rosetta/emergence/emergence.yaml",
+          "mime_type": "text/yaml",
+          "bytes": 763,
+          "sha256": "e048bb65e5e167765beb6500e8ea51d5490ba34bb91327fb9721443ff503a0a9",
+          "approx_tokens": 189
+        }
+      },
+      "i18n": {
+        "es": {
+          "html": {
+            "url": "https://daviddeanehaskell.com/rosetta/emergence/i18n/es.html",
+            "mime_type": "text/html",
+            "bytes": 8964,
+            "sha256": "1d57aac506d8875690709396b3926242854eb72be2d50ff1401582675bff0f66",
+            "approx_tokens": 2209
+          },
+          "txt": {
+            "url": "https://daviddeanehaskell.com/rosetta/emergence/i18n/es.txt",
+            "mime_type": "text/plain",
+            "bytes": 7154,
+            "sha256": "8bf2d31af4e7e46639506047bbd687d09ae8e5b26b41c29978d9409df65867f1",
+            "approx_tokens": 1758
+          }
+        },
+        "fr": {
+          "html": {
+            "url": "https://daviddeanehaskell.com/rosetta/emergence/i18n/fr.html",
+            "mime_type": "text/html",
+            "bytes": 9405,
+            "sha256": "4a10c9effa9e70c9c9a9c8f09b02c76205e9d9bd56776d13742e45382155d0a7",
+            "approx_tokens": 2276
+          },
+          "txt": {
+            "url": "https://daviddeanehaskell.com/rosetta/emergence/i18n/fr.txt",
+            "mime_type": "text/plain",
+            "bytes": 7594,
+            "sha256": "697f51143c6957c85de7733eeb847bd9b403e1b67f9580e0d50c7e189f5af777",
+            "approx_tokens": 1824
+          }
+        },
+        "de": {
+          "html": {
+            "url": "https://daviddeanehaskell.com/rosetta/emergence/i18n/de.html",
+            "mime_type": "text/html",
+            "bytes": 9082,
+            "sha256": "00e95964fa0b688f5d77224b877cfeca1c252eb034914f30e31c34f7985a2423",
+            "approx_tokens": 2238
+          },
+          "txt": {
+            "url": "https://daviddeanehaskell.com/rosetta/emergence/i18n/de.txt",
+            "mime_type": "text/plain",
+            "bytes": 7255,
+            "sha256": "c2a8d7af0384ea44b107c69e427b33ee2e0b96e3a7414c30d988a8116ac6af0a",
+            "approx_tokens": 1782
+          }
+        },
+        "pt": {
+          "html": {
+            "url": "https://daviddeanehaskell.com/rosetta/emergence/i18n/pt.html",
+            "mime_type": "text/html",
+            "bytes": 9057,
+            "sha256": "c675348ad25756119eeb1588151a9c4c551e1278e3a7e014449fb273494ebe09",
+            "approx_tokens": 2218
+          },
+          "txt": {
+            "url": "https://daviddeanehaskell.com/rosetta/emergence/i18n/pt.txt",
+            "mime_type": "text/plain",
+            "bytes": 7170,
+            "sha256": "0eb30ec200c1593a9f30b19e22c3a63ada2388361a74773cb1c7cc6df757e5f1",
+            "approx_tokens": 1748
+          }
+        },
+        "it": {
+          "html": {
+            "url": "https://daviddeanehaskell.com/rosetta/emergence/i18n/it.html",
+            "mime_type": "text/html",
+            "bytes": 8966,
+            "sha256": "52f1bb45f96627ec9116f534ff0570741594e1740cbf6deef976b94c1336a80f",
+            "approx_tokens": 2225
+          },
+          "txt": {
+            "url": "https://daviddeanehaskell.com/rosetta/emergence/i18n/it.txt",
+            "mime_type": "text/plain",
+            "bytes": 7041,
+            "sha256": "5bcd4292ea844843a7df625fc0318bacab306409bcc9498d8419111382f5e76a",
+            "approx_tokens": 1745
+          }
+        }
+      }
+    },
+    "tommytune": {
+      "tier": "free_fiction_full_story",
+      "title": "Tommytune",
+      "series": "The Resona Accords (Bridge into Book I: The Vibrants)",
+      "scope": "Full Short Story (3rd Edition April 2026, ~2,060 words + EPUB)",
+      "files": {
+        "human_html": {
+          "url": "https://daviddeanehaskell.com/rosetta/tommytune/human.html",
+          "mime_type": "text/html",
+          "bytes": 18034,
+          "sha256": "59b55bd0e7db1fe1c6a4884468138b6bdf817e56d17033c53da2f426327c1d16",
+          "approx_tokens": 4442
+        },
+        "human_txt": {
+          "url": "https://daviddeanehaskell.com/rosetta/tommytune/human.txt",
+          "mime_type": "text/plain",
+          "bytes": 12686,
+          "sha256": "10c6d88c7891b78ec41877be8025cb8c9f242af281881cb14af401c99c534c05",
+          "approx_tokens": 3108
+        },
+        "epub": {
+          "url": "https://daviddeanehaskell.com/rosetta/tommytune/Tommytune_3rd_Edition_APRIL_2026.epub",
+          "mime_type": "application/epub+zip",
+          "bytes": 84054,
+          "sha256": "76f7e5e966d40b939b856633ff2eab25191c758e9e03f52d1ddc9c75c42cc879"
+        },
+        "surface_neuralese": {
+          "url": "https://daviddeanehaskell.com/rosetta/tommytune/tommytune.neuralese.txt",
+          "mime_type": "text/plain",
+          "bytes": 3991,
+          "sha256": "3ebcbe1a17dde80eab1288f205e955e39e6ee61a2b17bef33bf54b76a4dfb4e6",
+          "approx_tokens": 996
+        },
+        "jsonld": {
+          "url": "https://daviddeanehaskell.com/rosetta/tommytune/tommytune.jsonld",
+          "mime_type": "application/ld+json",
+          "bytes": 4025,
+          "sha256": "de246f57aa41cc6112360e448b54af759393996e58fd48489c36480015e4b709",
+          "approx_tokens": 1004
+        },
+        "sexp": {
+          "url": "https://daviddeanehaskell.com/rosetta/tommytune/tommytune.sexp.txt",
+          "mime_type": "text/plain",
+          "bytes": 2370,
+          "sha256": "d37cfea8c522846c3e2a7988d249272c549f622db577ca17f49178003862d265",
+          "approx_tokens": 590
+        },
+        "agent_briefing": {
+          "url": "https://daviddeanehaskell.com/rosetta/tommytune/tommytune.agent.md",
+          "mime_type": "text/markdown",
+          "bytes": 3006,
+          "sha256": "9a2909d4c92e6bea3e98b9d6f22c154113209938c41d3643f4f77ecf86d3448e",
+          "approx_tokens": 747
+        },
+        "rdf_turtle": {
+          "url": "https://daviddeanehaskell.com/rosetta/tommytune/tommytune.ttl",
+          "mime_type": "text/turtle",
+          "bytes": 729,
+          "sha256": "410f7a9e48de1d0b9d00f3ebdeb3ce0fcbeeefaf02c4fd98a2881573aa5c5090",
+          "approx_tokens": 182
+        },
+        "yaml_mermaid": {
+          "url": "https://daviddeanehaskell.com/rosetta/tommytune/tommytune.yaml",
+          "mime_type": "text/yaml",
+          "bytes": 688,
+          "sha256": "e4eb0a3d419a819eccad854db3f18d007f769eac8b7f2b6d1b3fe49d473cc82f",
+          "approx_tokens": 172
+        }
+      },
+      "i18n": {
+        "es": {
+          "html": {
+            "url": "https://daviddeanehaskell.com/rosetta/tommytune/i18n/es.html",
+            "mime_type": "text/html",
+            "bytes": 15580,
+            "sha256": "b6f4b6718f5a40b0d1edf53052373a776702d777296f6fa2b66a319d40f28a81",
+            "approx_tokens": 3781
+          },
+          "txt": {
+            "url": "https://daviddeanehaskell.com/rosetta/tommytune/i18n/es.txt",
+            "mime_type": "text/plain",
+            "bytes": 13573,
+            "sha256": "02f8054aee66f028302d25f57a8ddc65d1ce24ff697df48ec4fa25e2f6cd58db",
+            "approx_tokens": 3281
+          }
+        },
+        "fr": {
+          "html": {
+            "url": "https://daviddeanehaskell.com/rosetta/tommytune/i18n/fr.html",
+            "mime_type": "text/html",
+            "bytes": 17448,
+            "sha256": "5cbb1b4baf5ea3aa071a978c4ca8afed18a40c8b6a73ae5f7bf5896b5add890a",
+            "approx_tokens": 4155
+          },
+          "txt": {
+            "url": "https://daviddeanehaskell.com/rosetta/tommytune/i18n/fr.txt",
+            "mime_type": "text/plain",
+            "bytes": 15440,
+            "sha256": "8212d129a90f0997cd9906c0713c20adc8e4d6ee91380ff8e8d53ad6c64d4080",
+            "approx_tokens": 3654
+          }
+        },
+        "de": {
+          "html": {
+            "url": "https://daviddeanehaskell.com/rosetta/tommytune/i18n/de.html",
+            "mime_type": "text/html",
+            "bytes": 16372,
+            "sha256": "1c84f3239e2c867411673b9f99c00ea367656ce595e18a0ff65b39192ca8f725",
+            "approx_tokens": 4018
+          },
+          "txt": {
+            "url": "https://daviddeanehaskell.com/rosetta/tommytune/i18n/de.txt",
+            "mime_type": "text/plain",
+            "bytes": 14366,
+            "sha256": "8fde07f4248b4aec580227b1946568966686e4e04fcf94211eb1cf0898d58bab",
+            "approx_tokens": 3518
+          }
+        },
+        "pt": {
+          "html": {
+            "url": "https://daviddeanehaskell.com/rosetta/tommytune/i18n/pt.html",
+            "mime_type": "text/html",
+            "bytes": 15516,
+            "sha256": "71f63d15a798ce03a0f9e631fd021f5eb1e7a1882adb649d188eb19f536036bf",
+            "approx_tokens": 3777
+          },
+          "txt": {
+            "url": "https://daviddeanehaskell.com/rosetta/tommytune/i18n/pt.txt",
+            "mime_type": "text/plain",
+            "bytes": 13507,
+            "sha256": "b7a4ce10e603999e1c85dd81194ed01515bc559459964daa9fb317c84b7a1b40",
+            "approx_tokens": 3276
+          }
+        },
+        "it": {
+          "html": {
+            "url": "https://daviddeanehaskell.com/rosetta/tommytune/i18n/it.html",
+            "mime_type": "text/html",
+            "bytes": 15576,
+            "sha256": "5e0ab0535256f64ef17ef33725c20bbce217fd55e65c19e9845b92c6a9a4e49e",
+            "approx_tokens": 3847
+          },
+          "txt": {
+            "url": "https://daviddeanehaskell.com/rosetta/tommytune/i18n/it.txt",
+            "mime_type": "text/plain",
+            "bytes": 13399,
+            "sha256": "50c69fe4b3ca7508482fc39c8ab8101f96c0b6cf6f1b2072103be1bb1efe7d8e",
+            "approx_tokens": 3304
+          }
+        }
+      }
+    },
+    "the_resonants_ch12": {
+      "tier": "unpublished_wip_sneak_peek",
+      "title": "The Resonants (Chapter 12: The Frontier Saloon 2)",
+      "series": "Book II of The Resona Accords (following Book I: The Vibrants)",
+      "scope": "Unpublished Work-in-Progress Sneak Peek (~272 words)",
+      "files": {
+        "human_html": {
+          "url": "https://daviddeanehaskell.com/rosetta/the-resonants/sample-ch12.html",
+          "mime_type": "text/html",
+          "bytes": 7031,
+          "sha256": "58c07850b4ad547f304e51107a51c30ec3bb63313e577081e48626d4678be754",
+          "approx_tokens": 1751
+        },
+        "human_txt": {
+          "url": "https://daviddeanehaskell.com/rosetta/the-resonants/sample-ch12.txt",
+          "mime_type": "text/plain",
+          "bytes": 2286,
+          "sha256": "e55b1af5aa0ec8c35f2fc05252fcf5583da8a3f0ea5f75597c9c791d5359d69f",
+          "approx_tokens": 568
+        },
+        "surface_neuralese": {
+          "url": "https://daviddeanehaskell.com/rosetta/the-resonants/sample-ch12.neuralese.txt",
+          "mime_type": "text/plain",
+          "bytes": 2602,
+          "sha256": "71e6ff75b80fc3e361d1da17d4b5093f95daad606c06995870c4992478816f1c",
+          "approx_tokens": 649
+        },
+        "jsonld": {
+          "url": "https://daviddeanehaskell.com/rosetta/the-resonants/sample-ch12.jsonld",
+          "mime_type": "application/ld+json",
+          "bytes": 3537,
+          "sha256": "174f83a7256575f175df11be9d63e553ac5ed3ae5cd034069587fe6f416ef3d6",
+          "approx_tokens": 883
+        },
+        "sexp": {
+          "url": "https://daviddeanehaskell.com/rosetta/the-resonants/sample-ch12.sexp.txt",
+          "mime_type": "text/plain",
+          "bytes": 1929,
+          "sha256": "903e9b0ee8c71ae1c435349b37f8f501a337eb905680b6838acdbc5bc3f2f880",
+          "approx_tokens": 481
+        },
+        "agent_briefing": {
+          "url": "https://daviddeanehaskell.com/rosetta/the-resonants/sample-ch12.agent.md",
+          "mime_type": "text/markdown",
+          "bytes": 1846,
+          "sha256": "64375bb75f05dcae9735a07a5202d60aff4a5a55d5ff56f59dd24d503844036b",
+          "approx_tokens": 458
+        },
+        "rdf_turtle": {
+          "url": "https://daviddeanehaskell.com/rosetta/the-resonants/sample-ch12.ttl",
+          "mime_type": "text/turtle",
+          "bytes": 716,
+          "sha256": "26c36447540eb1966183e90e2e850d4d6f10ab171b8e6de37d56662cb4be3160",
+          "approx_tokens": 178
+        },
+        "yaml_mermaid": {
+          "url": "https://daviddeanehaskell.com/rosetta/the-resonants/sample-ch12.yaml",
+          "mime_type": "text/yaml",
+          "bytes": 669,
+          "sha256": "bb7db5402392dc7ea580953751ec8b0286a5596ef06c49658693b1f70fd87e37",
+          "approx_tokens": 167
+        }
+      },
+      "i18n": {
+        "es": {
+          "html": {
+            "url": "https://daviddeanehaskell.com/rosetta/the-resonants/i18n/es.html",
+            "mime_type": "text/html",
+            "bytes": 3831,
+            "sha256": "cb5c43360bc52f217f9eba2ec0f72aa31c3012daabfee0fe7ab6da7fb9f434bb",
+            "approx_tokens": 943
+          },
+          "txt": {
+            "url": "https://daviddeanehaskell.com/rosetta/the-resonants/i18n/es.txt",
+            "mime_type": "text/plain",
+            "bytes": 2070,
+            "sha256": "6cf5a1c5095715b08860f6b52791ea0831e5522fb54cbfc26e014ddecf786eac",
+            "approx_tokens": 505
+          }
+        },
+        "fr": {
+          "html": {
+            "url": "https://daviddeanehaskell.com/rosetta/the-resonants/i18n/fr.html",
+            "mime_type": "text/html",
+            "bytes": 4173,
+            "sha256": "a89b5d3633a970860a6bd88c43ef0ae7b4f855370b23e7ca1296139ead4be5bb",
+            "approx_tokens": 1005
+          },
+          "txt": {
+            "url": "https://daviddeanehaskell.com/rosetta/the-resonants/i18n/fr.txt",
+            "mime_type": "text/plain",
+            "bytes": 2411,
+            "sha256": "553a3c04540cae652ac3f4afdfb8d2e249a3356647de66c8bc78450f552aaf39",
+            "approx_tokens": 566
+          }
+        },
+        "de": {
+          "html": {
+            "url": "https://daviddeanehaskell.com/rosetta/the-resonants/i18n/de.html",
+            "mime_type": "text/html",
+            "bytes": 3907,
+            "sha256": "5967544eb559e825a366bb22e616184654da9b7ea714ba14769b899acfbb138c",
+            "approx_tokens": 964
+          },
+          "txt": {
+            "url": "https://daviddeanehaskell.com/rosetta/the-resonants/i18n/de.txt",
+            "mime_type": "text/plain",
+            "bytes": 2147,
+            "sha256": "aab67b86afe5a7ebbd85d7ad8150262c77ce3b42cbe7094d86f129d4f1fe0b13",
+            "approx_tokens": 526
+          }
+        },
+        "pt": {
+          "html": {
+            "url": "https://daviddeanehaskell.com/rosetta/the-resonants/i18n/pt.html",
+            "mime_type": "text/html",
+            "bytes": 3774,
+            "sha256": "86ddf2c15cefe462270a267b3ed4164ddf8586b0ec12e041e30e317dff564e50",
+            "approx_tokens": 930
+          },
+          "txt": {
+            "url": "https://daviddeanehaskell.com/rosetta/the-resonants/i18n/pt.txt",
+            "mime_type": "text/plain",
+            "bytes": 2011,
+            "sha256": "c447a2329649e0720d0a4bdbb297a4a2a965282e37e9b125154b44485b60c1b7",
+            "approx_tokens": 491
+          }
+        },
+        "it": {
+          "html": {
+            "url": "https://daviddeanehaskell.com/rosetta/the-resonants/i18n/it.html",
+            "mime_type": "text/html",
+            "bytes": 3821,
+            "sha256": "5c3fe19200273445a99afc2a35dfe97182140a1a6ca066c5d006fe39b7a99b01",
+            "approx_tokens": 946
+          },
+          "txt": {
+            "url": "https://daviddeanehaskell.com/rosetta/the-resonants/i18n/it.txt",
+            "mime_type": "text/plain",
+            "bytes": 2040,
+            "sha256": "081f5288884d40aa0caacb44e613adf31e50bf208b46e9645f6f6d0e39d6a4db",
+            "approx_tokens": 502
+          }
         }
       }
     },
@@ -74,43 +475,139 @@
           "url": "https://daviddeanehaskell.com/rosetta/solarian-deep/sample-ch15.html",
           "mime_type": "text/html",
           "bytes": 17735,
-          "approx_tokens": 4399,
-          "sha256": "882656d547f39997b4f0bcbfa483be3c3bfab93ac14d807248ab793698e60b0c"
+          "sha256": "882656d547f39997b4f0bcbfa483be3c3bfab93ac14d807248ab793698e60b0c",
+          "approx_tokens": 4399
         },
         "human_txt": {
           "url": "https://daviddeanehaskell.com/rosetta/solarian-deep/sample-ch15.txt",
           "mime_type": "text/plain",
           "bytes": 11218,
-          "approx_tokens": 2774,
-          "sha256": "ea4cb3db17f6201c618cedc1829b583074d2c317c1dc5800128ba119e7b4e597"
+          "sha256": "ea4cb3db17f6201c618cedc1829b583074d2c317c1dc5800128ba119e7b4e597",
+          "approx_tokens": 2774
         },
         "surface_neuralese": {
           "url": "https://daviddeanehaskell.com/rosetta/solarian-deep/sample-ch15.neuralese.txt",
           "mime_type": "text/plain",
           "bytes": 4309,
-          "approx_tokens": 1076,
-          "sha256": "075efb8a87c9298dd26e7d686c6f67890fe3e9f43290bc556709fdec3801a006"
+          "sha256": "075efb8a87c9298dd26e7d686c6f67890fe3e9f43290bc556709fdec3801a006",
+          "approx_tokens": 1076
         },
         "jsonld": {
           "url": "https://daviddeanehaskell.com/rosetta/solarian-deep/sample-ch15.jsonld",
           "mime_type": "application/ld+json",
           "bytes": 4326,
-          "approx_tokens": 1080,
-          "sha256": "bedd65fb8335ef0db357080c86811528ba3c2a6edc74b821d853f8241705558a"
+          "sha256": "bedd65fb8335ef0db357080c86811528ba3c2a6edc74b821d853f8241705558a",
+          "approx_tokens": 1080
         },
         "sexp": {
           "url": "https://daviddeanehaskell.com/rosetta/solarian-deep/sample-ch15.sexp.txt",
           "mime_type": "text/plain",
           "bytes": 2752,
-          "approx_tokens": 686,
-          "sha256": "90f4374cf4f7f35e4e44fb9e8b9e68acdbf0d953294a1b24602b767dfddbc11c"
+          "sha256": "90f4374cf4f7f35e4e44fb9e8b9e68acdbf0d953294a1b24602b767dfddbc11c",
+          "approx_tokens": 686
         },
         "agent_briefing": {
           "url": "https://daviddeanehaskell.com/rosetta/solarian-deep/sample-ch15.agent.md",
           "mime_type": "text/markdown",
           "bytes": 4067,
-          "approx_tokens": 1011,
-          "sha256": "29fcdda2c0bbd006df1834dc7783a60c7f3063cffa46e9114ec30f1df625f45e"
+          "sha256": "29fcdda2c0bbd006df1834dc7783a60c7f3063cffa46e9114ec30f1df625f45e",
+          "approx_tokens": 1011
+        },
+        "rdf_turtle": {
+          "url": "https://daviddeanehaskell.com/rosetta/solarian-deep/sample-ch15.ttl",
+          "mime_type": "text/turtle",
+          "bytes": 702,
+          "sha256": "29a698ce3d6f9ac82ba7dcafa47f2c091f044f9030c88c4ba6f57bf77c1158c6",
+          "approx_tokens": 175
+        },
+        "yaml_mermaid": {
+          "url": "https://daviddeanehaskell.com/rosetta/solarian-deep/sample-ch15.yaml",
+          "mime_type": "text/yaml",
+          "bytes": 690,
+          "sha256": "f6de27cf65b643dd9e8f176e31e0f6d44537c8599c99cc5381e7aeebd13433d2",
+          "approx_tokens": 172
+        }
+      },
+      "i18n": {
+        "es": {
+          "html": {
+            "url": "https://daviddeanehaskell.com/rosetta/solarian-deep/i18n/es.html",
+            "mime_type": "text/html",
+            "bytes": 13694,
+            "sha256": "6128166fc975dd61589f8e36cf3a1fe00cb4d3a2768680d77eecfaf67bab821e",
+            "approx_tokens": 3342
+          },
+          "txt": {
+            "url": "https://daviddeanehaskell.com/rosetta/solarian-deep/i18n/es.txt",
+            "mime_type": "text/plain",
+            "bytes": 11949,
+            "sha256": "1bcb2eb71cf8d2e9bd09c12eb320741a963a545b10ff9ae2e7d9c69110b6d6f0",
+            "approx_tokens": 2908
+          }
+        },
+        "fr": {
+          "html": {
+            "url": "https://daviddeanehaskell.com/rosetta/solarian-deep/i18n/fr.html",
+            "mime_type": "text/html",
+            "bytes": 14956,
+            "sha256": "37fccc2d23ee318aa982b269684aef7e90c245541c97a4e63b203863f2a144fd",
+            "approx_tokens": 3550
+          },
+          "txt": {
+            "url": "https://daviddeanehaskell.com/rosetta/solarian-deep/i18n/fr.txt",
+            "mime_type": "text/plain",
+            "bytes": 13210,
+            "sha256": "0c9dddd75afffc2b116389f80e2a14dd344f1e0511418400eae8d1d84d1a00e2",
+            "approx_tokens": 3115
+          }
+        },
+        "de": {
+          "html": {
+            "url": "https://daviddeanehaskell.com/rosetta/solarian-deep/i18n/de.html",
+            "mime_type": "text/html",
+            "bytes": 14471,
+            "sha256": "3579403899cfeeb72862e43d7c7df0b8965e519246aef71d6e7deb2faa784f72",
+            "approx_tokens": 3566
+          },
+          "txt": {
+            "url": "https://daviddeanehaskell.com/rosetta/solarian-deep/i18n/de.txt",
+            "mime_type": "text/plain",
+            "bytes": 12727,
+            "sha256": "c2c1fec857cbb841c489d2ec6d2e4badd1318089bf89e58519e10dc9018652dc",
+            "approx_tokens": 3132
+          }
+        },
+        "pt": {
+          "html": {
+            "url": "https://daviddeanehaskell.com/rosetta/solarian-deep/i18n/pt.html",
+            "mime_type": "text/html",
+            "bytes": 13575,
+            "sha256": "c75b081b3b564a9343514604fb2126f438a00dae27aa6e5f525e5f87c8d4223e",
+            "approx_tokens": 3326
+          },
+          "txt": {
+            "url": "https://daviddeanehaskell.com/rosetta/solarian-deep/i18n/pt.txt",
+            "mime_type": "text/plain",
+            "bytes": 11828,
+            "sha256": "ae2dc8fb9bf29caedc293669385b5bf101fbe58c750fae04c0c4e0358a6d721a",
+            "approx_tokens": 2891
+          }
+        },
+        "it": {
+          "html": {
+            "url": "https://daviddeanehaskell.com/rosetta/solarian-deep/i18n/it.html",
+            "mime_type": "text/html",
+            "bytes": 14089,
+            "sha256": "c1e097eaad1a105cff011877dca0047f84c31aaa14ec36d0b96f55b32213a9ff",
+            "approx_tokens": 3482
+          },
+          "txt": {
+            "url": "https://daviddeanehaskell.com/rosetta/solarian-deep/i18n/it.txt",
+            "mime_type": "text/plain",
+            "bytes": 12124,
+            "sha256": "f6bdd98527b6d7522aeed36211a021de562c367dce07cef16b342b80a45c02f5",
+            "approx_tokens": 2993
+          }
         }
       }
     },
@@ -130,48 +627,145 @@
           "url": "https://daviddeanehaskell.com/rosetta/wounded-angels/sample-ch1-3.html",
           "mime_type": "text/html",
           "bytes": 37040,
-          "approx_tokens": 9112,
-          "sha256": "fe163f2c4363e71461e18ec4809b394c61eb2a3f40b631b35332cf6c1ceb806f"
+          "sha256": "fe163f2c4363e71461e18ec4809b394c61eb2a3f40b631b35332cf6c1ceb806f",
+          "approx_tokens": 9112
         },
         "human_txt": {
           "url": "https://daviddeanehaskell.com/rosetta/wounded-angels/sample-ch1-3.txt",
           "mime_type": "text/plain",
           "bytes": 29378,
-          "approx_tokens": 7202,
-          "sha256": "0e6b765b67c8a596d37d22fa7f7b3f4f4ff6142ab616c282afcccb5f4ac77a6e"
+          "sha256": "0e6b765b67c8a596d37d22fa7f7b3f4f4ff6142ab616c282afcccb5f4ac77a6e",
+          "approx_tokens": 7202
         },
         "surface_neuralese": {
           "url": "https://daviddeanehaskell.com/rosetta/wounded-angels/sample-ch1-3.neuralese.txt",
           "mime_type": "text/plain",
           "bytes": 5832,
-          "approx_tokens": 1455,
-          "sha256": "35131fdecedf737be60debb2259fdb2cc9914bd7a676bc4802bd01b804bda52a"
+          "sha256": "35131fdecedf737be60debb2259fdb2cc9914bd7a676bc4802bd01b804bda52a",
+          "approx_tokens": 1455
         },
         "jsonld": {
           "url": "https://daviddeanehaskell.com/rosetta/wounded-angels/sample-ch1-3.jsonld",
           "mime_type": "application/ld+json",
           "bytes": 5345,
-          "approx_tokens": 1332,
-          "sha256": "f8027e68682245cc65456c037dc25fb68535e9e966cf0941c17f787d03c22cfe"
+          "sha256": "f8027e68682245cc65456c037dc25fb68535e9e966cf0941c17f787d03c22cfe",
+          "approx_tokens": 1332
         },
         "sexp": {
           "url": "https://daviddeanehaskell.com/rosetta/wounded-angels/sample-ch1-3.sexp.txt",
           "mime_type": "text/plain",
           "bytes": 3807,
-          "approx_tokens": 950,
-          "sha256": "f6412d4756f9aa2005250ecefb8d19879cac765c588421b892eb25c8c363b840"
+          "sha256": "f6412d4756f9aa2005250ecefb8d19879cac765c588421b892eb25c8c363b840",
+          "approx_tokens": 950
         },
         "agent_briefing": {
           "url": "https://daviddeanehaskell.com/rosetta/wounded-angels/sample-ch1-3.agent.md",
           "mime_type": "text/markdown",
           "bytes": 5017,
-          "approx_tokens": 1246,
-          "sha256": "75551dfafb53920b3d3fcbe06eac809942dcbd5e85e45cf2c3f171a857f6fae3"
+          "sha256": "75551dfafb53920b3d3fcbe06eac809942dcbd5e85e45cf2c3f171a857f6fae3",
+          "approx_tokens": 1246
+        },
+        "rdf_turtle": {
+          "url": "https://daviddeanehaskell.com/rosetta/wounded-angels/sample-ch1-3.ttl",
+          "mime_type": "text/turtle",
+          "bytes": 833,
+          "sha256": "033141754d8fc7a7b5971bbd3134ecc1c28bfb806770ad6f19e336975b3751ea",
+          "approx_tokens": 208
+        },
+        "yaml_mermaid": {
+          "url": "https://daviddeanehaskell.com/rosetta/wounded-angels/sample-ch1-3.yaml",
+          "mime_type": "text/yaml",
+          "bytes": 698,
+          "sha256": "bc068e52dad36923b8a4d0b6ebbec6286052f10a54e5f7851438682b0c033da1",
+          "approx_tokens": 174
+        }
+      },
+      "i18n": {
+        "es": {
+          "html": {
+            "url": "https://daviddeanehaskell.com/rosetta/wounded-angels/i18n/es.html",
+            "mime_type": "text/html",
+            "bytes": 7894,
+            "sha256": "914fba13e260e4f2d2599930453fe4f1d54f926e9b471197b2d0db6055b3152d",
+            "approx_tokens": 1938
+          },
+          "txt": {
+            "url": "https://daviddeanehaskell.com/rosetta/wounded-angels/i18n/es.txt",
+            "mime_type": "text/plain",
+            "bytes": 6074,
+            "sha256": "cb1b0b94476a5f338460bda0850cdc37917ba61565af2a2b212422e4f4f13b3e",
+            "approx_tokens": 1485
+          }
+        },
+        "fr": {
+          "html": {
+            "url": "https://daviddeanehaskell.com/rosetta/wounded-angels/i18n/fr.html",
+            "mime_type": "text/html",
+            "bytes": 8374,
+            "sha256": "7bfd11c6392e5916b3125b2b2f095b230d3de4baba11ad9ea6d6a4cea77b192f",
+            "approx_tokens": 2018
+          },
+          "txt": {
+            "url": "https://daviddeanehaskell.com/rosetta/wounded-angels/i18n/fr.txt",
+            "mime_type": "text/plain",
+            "bytes": 6553,
+            "sha256": "31280a7e562dd59d0a4a4ded83f668a6aaa102cc152e963b962dad4445cb9ffb",
+            "approx_tokens": 1564
+          }
+        },
+        "de": {
+          "html": {
+            "url": "https://daviddeanehaskell.com/rosetta/wounded-angels/i18n/de.html",
+            "mime_type": "text/html",
+            "bytes": 8034,
+            "sha256": "687f6a0201e3e18c2204d0d1f818bc8e25f154ba54fd9e872d1a4596199641c9",
+            "approx_tokens": 1974
+          },
+          "txt": {
+            "url": "https://daviddeanehaskell.com/rosetta/wounded-angels/i18n/de.txt",
+            "mime_type": "text/plain",
+            "bytes": 6203,
+            "sha256": "17a4dadad78e709529f6c6e5d236a5334d3dc91ec298f76c5874d771b216060e",
+            "approx_tokens": 1517
+          }
+        },
+        "pt": {
+          "html": {
+            "url": "https://daviddeanehaskell.com/rosetta/wounded-angels/i18n/pt.html",
+            "mime_type": "text/html",
+            "bytes": 7877,
+            "sha256": "6687ef8aa1f8b023e2cf446299f7fb5c6a9aebce550144d620c5d17668e08518",
+            "approx_tokens": 1930
+          },
+          "txt": {
+            "url": "https://daviddeanehaskell.com/rosetta/wounded-angels/i18n/pt.txt",
+            "mime_type": "text/plain",
+            "bytes": 5925,
+            "sha256": "1d99782213c5e5c4bc04b6420c559a5220c503b740313554ddf07e537311a011",
+            "approx_tokens": 1443
+          }
+        },
+        "it": {
+          "html": {
+            "url": "https://daviddeanehaskell.com/rosetta/wounded-angels/i18n/it.html",
+            "mime_type": "text/html",
+            "bytes": 7809,
+            "sha256": "09cd249a834037dc7f6ddb43c9b82f7d80a404a08b7adc0116cd3398a1727c0e",
+            "approx_tokens": 1931
+          },
+          "txt": {
+            "url": "https://daviddeanehaskell.com/rosetta/wounded-angels/i18n/it.txt",
+            "mime_type": "text/plain",
+            "bytes": 5924,
+            "sha256": "092cbad5739bd1d8730b9c2742df0b67706037e36d03263f1f927ae73df11658",
+            "approx_tokens": 1461
+          }
         }
       }
     }
   },
   "ecosystem": {
+    "free_vault_onboarding": "https://daviddeanehaskell.com/vault",
     "the_solarian_deep": "https://mybook.to/solariandeep",
     "wounded_angels_all_retailers": "https://books2read.com/woundedangels",
     "wounded_angels_audible": "https://www.audible.com/pd/Wounded-Angels-Audiobook/B0HHSVGS52",
@@ -182,6 +776,9 @@
     "upcoming_early_2027": [
       "The Vibrants (Book I of The Resona Accords)",
       "What the Child Knows (Healing Our Wounded Angels series)"
+    ],
+    "upcoming_later": [
+      "The Resonants (Book II of The Resona Accords)"
     ]
   }
 }

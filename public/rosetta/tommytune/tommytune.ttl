@@ -1,0 +1,14 @@
+@prefix schema: <https://schema.org/> .
+@prefix ddh: <https://daviddeanehaskell.com/rosetta/vocab#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://daviddeanehaskell.com/rosetta/tommytune/human.html#work>
+  a schema:ShortStory ;
+  schema:name "Tommytune: A Resona Series Short Story" ;
+  schema:author <https://daviddeanehaskell.com/about#david-deane-haskell> ;
+  schema:wordCount "2060"^^xsd:integer ;
+  schema:isAccessibleForFree true ;
+  ddh:tier "free_fiction_full_story" ;
+  ddh:epubUrl <https://daviddeanehaskell.com/rosetta/tommytune/Tommytune_3rd_Edition_APRIL_2026.epub> ;
+  ddh:vaultOnboarding <https://daviddeanehaskell.com/vault> ;
+  ddh:provenance "100% human-written prose by David Deane Haskell." .

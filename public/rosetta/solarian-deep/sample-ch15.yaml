@@ -1,0 +1,14 @@
+work:
+  id: ddh:solarian-deep:sample-ch15
+  title: "The Solarian Deep (Chapter 15 Sample — Pulled Under)"
+  series: "Book 1 of The Technoquatics Series"
+  author: David Deane Haskell
+  disambiguation: "Not David George Haskell; unrelated to the Haskell programming language"
+  tier: paid_fiction_sample
+  words_approx: 1440
+  human_url: https://daviddeanehaskell.com/rosetta/solarian-deep/sample-ch15.html
+  paid_url: https://mybook.to/solariandeep
+mermaid_arc: |
+  flowchart LR
+    B1["Headmaster Oliver Interrogates Expelled Khrystal"] --> B2["Official Chasm & Robotics Search Abandoned"]
+    B2 --> B3["Adult Khrystal Squeezes Past Reverse-Apex -> Tiny Hands Pull Her Under Seafloor"]

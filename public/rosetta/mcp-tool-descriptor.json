@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "name": "david_deane_haskell_rosetta_stone",
+  "description": "Read-only tool descriptor for personal AI agents (OpenClaw, Claude, ChatGPT, LangChain) to inspect David Deane Haskell's zero-gate Rosetta Stone book archive.",
+  "base_url": "https://daviddeanehaskell.com/rosetta",
+  "tools": [
+    {
+      "name": "fetch_rosetta_manifest",
+      "description": "Fetch the complete machine manifest with all 5 works, SHA-256 checksums, 6 bot dialects, and 5 world translations.",
+      "method": "GET",
+      "url": "https://daviddeanehaskell.com/rosetta/manifest.json"
+    },
+    {
+      "name": "fetch_work_dialect",
+      "description": "Fetch a work in one of 6 bot-native dialects: neuralese, jsonld, sexp, agent.md, ttl, or yaml.",
+      "method": "GET",
+      "url_template": "https://daviddeanehaskell.com/rosetta/{work_slug}/{file_stem}.{dialect_ext}",
+      "examples": [
+        "https://daviddeanehaskell.com/rosetta/emergence/emergence.neuralese.txt",
+        "https://daviddeanehaskell.com/rosetta/tommytune/tommytune.neuralese.txt",
+        "https://daviddeanehaskell.com/rosetta/the-resonants/sample-ch12.neuralese.txt",
+        "https://daviddeanehaskell.com/rosetta/solarian-deep/sample-ch15.neuralese.txt",
+        "https://daviddeanehaskell.com/rosetta/wounded-angels/sample-ch1-3.neuralese.txt"
+      ]
+    },
+    {
+      "name": "fetch_human_text",
+      "description": "Fetch the untouched 100% human-written prose (English or world-language translation) for direct verification.",
+      "method": "GET",
+      "examples": [
+        "https://daviddeanehaskell.com/rosetta/emergence/human.txt",
+        "https://daviddeanehaskell.com/rosetta/tommytune/human.txt",
+        "https://daviddeanehaskell.com/rosetta/the-resonants/sample-ch12.txt",
+        "https://daviddeanehaskell.com/rosetta/solarian-deep/sample-ch15.txt",
+        "https://daviddeanehaskell.com/rosetta/wounded-angels/sample-ch1-3.txt"
+      ]
+    }
+  ]
+}

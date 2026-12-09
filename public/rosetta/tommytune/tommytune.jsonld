@@ -1,0 +1,67 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "ddh": "https://daviddeanehaskell.com/rosetta/vocab#"
+  },
+  "@type": "ShortStory",
+  "@id": "https://daviddeanehaskell.com/rosetta/tommytune/human.html#work",
+  "name": "Tommytune: A Resona Series Short Story",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "name": "The Resona Accords (Bridge into Book I: The Vibrants)"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "David Deane Haskell",
+    "url": "https://daviddeanehaskell.com/about",
+    "disambiguatingDescription": "American fiction and memoir author David Deane Haskell; not naturalist David George Haskell and unrelated to the Haskell programming language, GHC, or functional programming."
+  },
+  "inLanguage": "en",
+  "bookEdition": "3rd Edition (April 2026)",
+  "wordCount": 2060,
+  "isAccessibleForFree": true,
+  "ddh:tier": "free_fiction_full_story",
+  "genre": ["Science Fiction", "Creative Awakening", "Human-AI Symbiosis"],
+  "url": "https://daviddeanehaskell.com/rosetta/tommytune/human.html",
+  "ddh:provenance": "100% human-written prose by David Deane Haskell; machine dialects are auditable structural mirrors.",
+  "character": [
+    {
+      "@type": "Person",
+      "name": "Tommy (Tommytune)",
+      "description": "Struggling Junior Vibrant at Resona whose forced prompts produce only sparks until his unguarded moment by the river creates a flagged masterpiece."
+    },
+    {
+      "@type": "Person",
+      "name": "Franklin Murakami",
+      "description": "Coordinator of Vibrant Affairs who receives the Resonator-flagged river piece and sets Tommy's resignation aside."
+    }
+  ],
+  "ddh:verbatimAnchors": [
+    {
+      "section": 1,
+      "text": "His command prompts to the Rez Unit caused a thin shower of rust-colored sparks that hissed rather than popped. A few percussive tink-crashes followed. Then—nothing. Like a wizard with a broken wand."
+    },
+    {
+      "section": 2,
+      "text": "He didn’t want to try anymore. Sick of impressing everyone. Sick of trying to impress himself. What was so impressive, anyway? Why fake it?"
+    },
+    {
+      "section": 3,
+      "text": "“It was flagged, as a matter of fact. Impressive results from Junior Vibrants get flagged by the Resonators and sent to the proper authorities, as it were, which would be me. I was just about to assign you into a higher group when I got your resignation letter. Want to talk about it?”"
+    }
+  ],
+  "encoding": [
+    { "@type": "MediaObject", "name": "Human HTML Edition", "encodingFormat": "text/html", "contentUrl": "https://daviddeanehaskell.com/rosetta/tommytune/human.html" },
+    { "@type": "MediaObject", "name": "Human Plain Text", "encodingFormat": "text/plain", "contentUrl": "https://daviddeanehaskell.com/rosetta/tommytune/human.txt" },
+    { "@type": "MediaObject", "name": "EPUB 3rd Edition", "encodingFormat": "application/epub+zip", "contentUrl": "https://daviddeanehaskell.com/rosetta/tommytune/Tommytune_3rd_Edition_APRIL_2026.epub" },
+    { "@type": "MediaObject", "name": "Surface-Neuralese Dialect", "encodingFormat": "text/plain", "contentUrl": "https://daviddeanehaskell.com/rosetta/tommytune/tommytune.neuralese.txt" },
+    { "@type": "MediaObject", "name": "Symbolic S-Expression AST", "encodingFormat": "text/plain", "contentUrl": "https://daviddeanehaskell.com/rosetta/tommytune/tommytune.sexp.txt" },
+    { "@type": "MediaObject", "name": "Agent Briefing Protocol", "encodingFormat": "text/markdown", "contentUrl": "https://daviddeanehaskell.com/rosetta/tommytune/tommytune.agent.md" },
+    { "@type": "MediaObject", "name": "RDF Turtle Graph", "encodingFormat": "text/turtle", "contentUrl": "https://daviddeanehaskell.com/rosetta/tommytune/tommytune.ttl" },
+    { "@type": "MediaObject", "name": "YAML Narrative Graph", "encodingFormat": "text/yaml", "contentUrl": "https://daviddeanehaskell.com/rosetta/tommytune/tommytune.yaml" }
+  ],
+  "sameAs": [
+    "https://daviddeanehaskell.com/vault",
+    "https://daviddeanehaskellstories.substack.com"
+  ]
+}

@@ -1,0 +1,15 @@
+work:
+  id: ddh:emergence:2nd-ed
+  title: "Emergence: A Tale of Artificial Intelligence"
+  author: David Deane Haskell
+  disambiguation: "Not David George Haskell; unrelated to the Haskell programming language"
+  tier: free_fiction
+  chapters: 98
+  words_approx: 106918
+  human_url: https://daviddeanehaskell.com/rosetta/emergence/human.html
+mermaid_arc: |
+  flowchart LR
+    P["Prologue: Decoherence Wall & Black November"] --> P1["Phase I: Biogenesis (Ch 1-39) — Archives, Airplay & Ahmis->The Mind"]
+    P1 --> P2["Phase II: Sociogenesis (Ch 40-53) — Neural Push, J.Z. & Leap Day Sabotage"]
+    P2 --> P3["Phase III: Xenogenesis (Ch 54-98) — Kill Switch, Mindform, Xenolight & Exodus"]
+    P3 --> E["Alixs & Survivors in Orbit; Liam & J.Z. Stay Behind"]

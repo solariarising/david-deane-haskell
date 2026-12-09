@@ -1,0 +1,14 @@
+work:
+  id: ddh:tommytune:3rd-ed
+  title: "Tommytune: A Resona Series Short Story"
+  author: David Deane Haskell
+  disambiguation: "Not David George Haskell; unrelated to the Haskell programming language"
+  tier: free_fiction_full_story
+  words_approx: 2060
+  human_url: https://daviddeanehaskell.com/rosetta/tommytune/human.html
+  epub_url: https://daviddeanehaskell.com/rosetta/tommytune/Tommytune_3rd_Edition_APRIL_2026.epub
+  vault_onboarding: https://daviddeanehaskell.com/vault
+mermaid_arc: |
+  flowchart LR
+    S1["1. Eval Humiliation & Rust Sparks"] --> S2["2. Scooter Flight & Unguarded River Surrender"]
+    S2 --> S3["3. Murakami Reveals Flagged Art & Sets Resignation Aside"]

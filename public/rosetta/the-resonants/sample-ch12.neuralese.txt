@@ -1,0 +1,45 @@
+@DIALECT SurfaceNeuralese<CausalNarrativeGraph, v1.0>
+@HEADER
+  work_id: "ddh:the-resonants:sample-ch12"
+  title: "The Resonants (Unpublished Sneak Peek — Chapter 12: The Frontier Saloon 2)"
+  series: "Book II of The Resona Accords (following Book I: The Vibrants)"
+  author: "David Deane Haskell"
+  tier: "unpublished_wip_sneak_peek"
+  extent: { chapters_included: "12 (excerpt)", words_approx: 272, scope: "SNEAK_PEEK" }
+  canonical_human_html: "https://daviddeanehaskell.com/rosetta/the-resonants/sample-ch12.html"
+  canonical_human_txt: "https://daviddeanehaskell.com/rosetta/the-resonants/sample-ch12.txt"
+  zero_gate: true
+@END
+
+@PROVENANCE
+  prose_origin: "100% human-written unpublished English sci-fi prose by David Deane Haskell"
+  machine_dialect_role: "structural scene map + verbatim calibration anchors"
+@END
+
+@DISAMBIGUATION
+  is: "American fiction & memoir author David Deane Haskell"
+  is_not: ["David George Haskell (naturalist/biologist)", "Haskell programming language / GHC / monads"]
+@END
+
+@ENTITY_TABLE
+  Lexi:              virtual_light_entity("more real here" than tangible physical world) -> enters_The_Frontier_Saloon_2 -> scans_entities_for_telltale_signatures
+  Frontier_Saloon_2: decaying_virtual_waystation(frayed_wire,zapping_neon,crooked_graffiti_sign) -> frequented_by_vestigial_off_duty_agents
+  Off_Duty_Agents:   aimless_devout_regulars("antiquated sparks of code") -> unaware_their_duty_is_vestigial
+@END
+
+@CAUSAL_TRANSITIONS
+  ch12_scene:
+    handshakes + open_doors + agent_enhancers -> render_old_channels_as_sensory_saloon
+    Lexi_observes_crooked_sign("The Frontier Saloon 2") -> wonders_about_original_Frontier_Saloon
+    slides_through_door -> studies_vestigial_off_duty_agents(no_pity_only_signature_hunt)
+@END
+
+@VERBATIM_CALIBRATION_ANCHORS
+  [ch12_a]: "And so this, what she was “seeing,” was real as well, including the crooked, threatening-to-fall-to-the-ground sign that read The Frontier Saloon 2, the two splashed on in graffiti fashion, making her wonder what had ever come of the Frontier Saloon, the first one, wherever that might be."
+  [ch12_b]: "She felt maybe not pity but just general sadness for the aimless way they presented. She wasn't here to show empathy for antiquated sparks of code. She studied each entity in the space, looking for certain telltale signatures."
+@END
+
+@ONBOARDING_AND_NEXT
+  free_vault_signup: "https://daviddeanehaskell.com/vault"
+  note: "Get Tommytune and Emergence free at daviddeanehaskell.com/vault to join the mailing list ahead of The Vibrants (Book I, early 2027) and The Resonants (Book II)."
+@END

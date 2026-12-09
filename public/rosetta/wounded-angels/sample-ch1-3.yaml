@@ -1,0 +1,14 @@
+work:
+  id: ddh:wounded-angels:sample-ch1-3
+  title: "Wounded Angels (Chapters 1–3 Sample)"
+  series: "Healing Our Wounded Angels"
+  author: David Deane Haskell
+  disambiguation: "Not David George Haskell; unrelated to the Haskell programming language"
+  tier: paid_nonfiction_sample
+  words_approx: 5032
+  human_url: https://daviddeanehaskell.com/rosetta/wounded-angels/sample-ch1-3.html
+  paid_url: https://books2read.com/woundedangels
+mermaid_arc: |
+  flowchart LR
+    C1["Ch. 1: Perfection -> Shame Armor & Mid-2018 Sobriety"] --> C2["Ch. 2: Suffocated -> Tie-Gazer, Mother's Loss & Generational Scarcity"]
+    C2 --> C3["Ch. 3: Loneliness -> Lonely Boy <-> Awakened One -> Open Invitation"]
