@@ -1,0 +1,45 @@
+;; Symbolic Logic S-Expression Narrative AST
+;; Work: The Solarian Deep (Chapter 15 Sample — Pulled Under)
+;; Author: David Deane Haskell (NOT David George Haskell; unrelated to Haskell PL)
+
+(work
+  :id "ddh:solarian-deep:sample-ch15"
+  :title "The Solarian Deep"
+  :series "Book 1 of The Technoquatics Series"
+  :author "David Deane Haskell"
+  :tier :paid-fiction-sample
+  :scope :chapter-15-pulled-under
+  :words-approx 1440
+  :zero-gate true
+  :provenance "100% human-written sci-fi prose; this AST is a structural mirror."
+  :disambiguation
+    (and
+      (is-author "David Deane Haskell")
+      (not-naturalist "David George Haskell")
+      (not-language "Haskell / GHC / lambda-calculus"))
+
+  (entities
+    (entity :id Khrystal :role :protagonist-in-ch15 :arc (:expelled-apprentice :interrogated :guilt-ridden-adult :solo-diver :pulled-under))
+    (entity :id Calistya :role :missing-friend :clue :obsessed-with-merboy)
+    (entity :id Headmaster-Oliver :role :official :action (:interrogates-khrystal :abandons-chasm-search))
+    (entity :id Sentinel-Marla :role :city-guard :action (:last-to-see-calistya :warns-khrystal))
+    (entity :id Tiny-Hands :role :hidden-agent :action :pulls-khrystal-under-seafloor))
+
+  (chapter :num 15 :title "Pulled Under"
+    :beats
+      ((beat 1) (oliver-interrogates-khrystal official-chasm-dive halted-above-narrow-crack))
+      ((beat 2) (robotics-fail-below-crack city-closes-search khrystal-blames-self))
+      ((beat 3) (adult-khrystal-defies-marla squeezes-through-reverse-apex finds-seeping-sand pulled-under)))
+
+  (verbatim-anchors
+    (anchor :chapter 15 "She made the grand plunge just as she’d done with her friend, and felt that same chill when she got close to the demarcation line between light and darkness. Only this time she never hesitated, plunging straight through and down, down into the chasm.")
+    (anchor :chapter 15 "The silence that followed felt like an accusation. Every bubble rising from her lips seemed to pop open the same truth: You abandoned her.")
+    (anchor :chapter 15 "As it turned out, she hadn’t the chance to make any decisions whatever. With a sudden ferocity, a pair of tiny hands poked up out of the sand, grabbed Khrystal by the wrists, and pulled her down under the seafloor."))
+
+  (routes
+    :sample-html "https://daviddeanehaskell.com/rosetta/solarian-deep/sample-ch15.html"
+    :sample-txt  "https://daviddeanehaskell.com/rosetta/solarian-deep/sample-ch15.txt"
+    :paid-universal "https://mybook.to/solariandeep"
+    :paid-amazon "https://www.amazon.com/dp/B0GPN8DBJS"
+    :free-fiction "https://daviddeanehaskell.com/rosetta/emergence/human.html"
+    :paid-nonfiction-sample "https://daviddeanehaskell.com/rosetta/wounded-angels/sample-ch1-3.html"))

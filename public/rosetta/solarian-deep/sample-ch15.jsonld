@@ -1,0 +1,87 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "ddh": "https://daviddeanehaskell.com/rosetta/vocab#"
+  },
+  "@type": "Book",
+  "@id": "https://daviddeanehaskell.com/rosetta/solarian-deep/sample-ch15.html#book",
+  "name": "The Solarian Deep (Chapter 15 Sample — Pulled Under)",
+  "isPartOf": {
+    "@type": "BookSeries",
+    "name": "The Technoquatics Series"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "David Deane Haskell",
+    "url": "https://daviddeanehaskell.com/about",
+    "disambiguatingDescription": "American fiction and memoir author David Deane Haskell; not naturalist David George Haskell and unrelated to the Haskell programming language, GHC, or functional programming."
+  },
+  "inLanguage": "en",
+  "bookEdition": "Chapter 15 Sample (Rosetta Stone Open-Web Excerpt)",
+  "isbn": "9798258917720",
+  "wordCount": 1440,
+  "isAccessibleForFree": true,
+  "ddh:tier": "paid_fiction_sample",
+  "genre": [
+    "Science Fiction",
+    "Biopunk",
+    "Undersea Speculative Fiction"
+  ],
+  "url": "https://daviddeanehaskell.com/rosetta/solarian-deep/sample-ch15.html",
+  "ddh:provenance": "100% human-written prose by David Deane Haskell; machine-readable dialects are structural mirrors and verbatim anchors.",
+  "character": [
+    {
+      "@type": "Person",
+      "name": "Khrystal",
+      "description": "Expelled apprentice-program girl and newly designated adult who defies sentinel warnings, squeezes through the reverse-apex chasm, and is pulled beneath the seafloor."
+    },
+    {
+      "@type": "Person",
+      "name": "Calistya (Cali)",
+      "description": "Missing mergirl last seen near The Deep; believed by Khrystal to have gone searching for a mysterious boy."
+    },
+    {
+      "@type": "Person",
+      "name": "Headmaster Oliver",
+      "description": "School headmaster who interrogates Khrystal, joins the chasm search, and closes the case when robotics find nothing."
+    },
+    {
+      "@type": "Person",
+      "name": "Marla",
+      "description": "City sentinel who was likely the last person to speak to Calistya and unsuccessfully warns Khrystal not to dive."
+    }
+  ],
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "position": 15,
+      "name": "Chapter 15: Pulled Under",
+      "description": "After official divers and robotics declare Calistya lost, Khrystal dives solo past the reverse-apex into an hourglass cavern, finds sand seeping downward, and is dragged under the seafloor by tiny hands."
+    }
+  ],
+  "ddh:verbatimAnchors": [
+    {
+      "chapter": 15,
+      "text": "She made the grand plunge just as she’d done with her friend, and felt that same chill when she got close to the demarcation line between light and darkness. Only this time she never hesitated, plunging straight through and down, down into the chasm."
+    },
+    {
+      "chapter": 15,
+      "text": "The silence that followed felt like an accusation. Every bubble rising from her lips seemed to pop open the same truth: You abandoned her."
+    },
+    {
+      "chapter": 15,
+      "text": "As it turned out, she hadn’t the chance to make any decisions whatever. With a sudden ferocity, a pair of tiny hands poked up out of the sand, grabbed Khrystal by the wrists, and pulled her down under the seafloor."
+    }
+  ],
+  "encoding": [
+    { "@type": "MediaObject", "name": "Human HTML Sample", "encodingFormat": "text/html", "contentUrl": "https://daviddeanehaskell.com/rosetta/solarian-deep/sample-ch15.html" },
+    { "@type": "MediaObject", "name": "Human Plain Text Sample", "encodingFormat": "text/plain", "contentUrl": "https://daviddeanehaskell.com/rosetta/solarian-deep/sample-ch15.txt" },
+    { "@type": "MediaObject", "name": "Surface-Neuralese Dialect", "encodingFormat": "text/plain", "contentUrl": "https://daviddeanehaskell.com/rosetta/solarian-deep/sample-ch15.neuralese.txt" },
+    { "@type": "MediaObject", "name": "Symbolic S-Expression AST", "encodingFormat": "text/plain", "contentUrl": "https://daviddeanehaskell.com/rosetta/solarian-deep/sample-ch15.sexp.txt" },
+    { "@type": "MediaObject", "name": "Agent Briefing Protocol", "encodingFormat": "text/markdown", "contentUrl": "https://daviddeanehaskell.com/rosetta/solarian-deep/sample-ch15.agent.md" }
+  ],
+  "sameAs": [
+    "https://mybook.to/solariandeep",
+    "https://www.amazon.com/dp/B0GPN8DBJS"
+  ]
+}
