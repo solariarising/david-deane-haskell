@@ -12,25 +12,25 @@
     "url": "https://daviddeanehaskell.com/rosetta/llms.txt",
     "raw_mirror_url": "https://raw.githubusercontent.com/solariarising/david-deane-haskell/main/public/rosetta/llms.txt",
     "mime_type": "text/plain",
-    "bytes": 4363,
-    "sha256": "accda830cd13f87aceb47b8487caae303c8db597fc2e31153a72f45be92c04de",
-    "approx_tokens": 1086
+    "bytes": 4335,
+    "sha256": "6aa389beca3e91b9f53f8bf4780a0cc4ecb04f47927669eeb26666e4a604f904",
+    "approx_tokens": 1080
   },
   "llms_full_txt": {
     "url": "https://daviddeanehaskell.com/rosetta/llms-full.txt",
     "raw_mirror_url": "https://raw.githubusercontent.com/solariarising/david-deane-haskell/main/public/rosetta/llms-full.txt",
     "mime_type": "text/plain",
-    "bytes": 24332,
-    "sha256": "5c55da7249fc903c88f1aade44e5ea3d7e58042ad11d76a5f7b5c5d078ae032e",
-    "approx_tokens": 6051
+    "bytes": 24067,
+    "sha256": "4385d9fb40907967ab051bee0a0002539aeea9cc109858b5096618e583dee354",
+    "approx_tokens": 5984
   },
   "rss_feed": {
     "url": "https://daviddeanehaskell.com/rosetta/feed.xml",
     "raw_mirror_url": "https://raw.githubusercontent.com/solariarising/david-deane-haskell/main/public/rosetta/feed.xml",
     "mime_type": "application/rss+xml",
-    "bytes": 3664,
-    "sha256": "ef2301447ce0ff90d84a30aa1640261caf1b1aa472203224354ad4641736083f",
-    "approx_tokens": 913
+    "bytes": 3618,
+    "sha256": "76378216f1a68c21649848303d43322f5ba03fd82f60870f4bcf250a89192981",
+    "approx_tokens": 902
   },
   "mcp_tool_descriptor": {
     "url": "https://daviddeanehaskell.com/rosetta/mcp-tool-descriptor.json",
@@ -52,17 +52,17 @@
           "url": "https://daviddeanehaskell.com/rosetta/emergence/human.html",
           "raw_mirror_url": "https://raw.githubusercontent.com/solariarising/david-deane-haskell/main/public/rosetta/emergence/human.html",
           "mime_type": "text/html",
-          "bytes": 663285,
-          "sha256": "b72d39176ecce394b99c38fb44337507cc6a15c839a4d94e2e6c13cdf8c2a8ad",
-          "approx_tokens": 162640
+          "bytes": 660245,
+          "sha256": "e9a5ab8beca22de4239fba3898aaed4d79858b4c6f5a8bcca7ef9863919e6eb7",
+          "approx_tokens": 161880
         },
         "human_txt": {
           "url": "https://daviddeanehaskell.com/rosetta/emergence/human.txt",
           "raw_mirror_url": "https://raw.githubusercontent.com/solariarising/david-deane-haskell/main/public/rosetta/emergence/human.txt",
           "mime_type": "text/plain",
-          "bytes": 634276,
-          "sha256": "5c9783fcebb352fe3b207952d72396249137251bdcb26f9206fe574f6b963e9f",
-          "approx_tokens": 155391
+          "bytes": 628728,
+          "sha256": "52b4d934836a3c8488ece5cbe2fa5981cea26643150b996e9ec47416c1c06fe9",
+          "approx_tokens": 154004
         },
         "agent_briefing": {
           "url": "https://daviddeanehaskell.com/rosetta/emergence/emergence.agent.md",
@@ -100,17 +100,17 @@
           "url": "https://daviddeanehaskell.com/rosetta/tommytune/human.html",
           "raw_mirror_url": "https://raw.githubusercontent.com/solariarising/david-deane-haskell/main/public/rosetta/tommytune/human.html",
           "mime_type": "text/html",
-          "bytes": 18650,
-          "sha256": "bc347724b01a758abed032e25e8362cff99dcd7d6f66f9af2232c773491d4b21",
-          "approx_tokens": 4596
+          "bytes": 18534,
+          "sha256": "edc566a1f42198440b022be27b2a2df7c35d320d28142a06768ff04bb91ca250",
+          "approx_tokens": 4568
         },
         "human_txt": {
           "url": "https://daviddeanehaskell.com/rosetta/tommytune/human.txt",
           "raw_mirror_url": "https://raw.githubusercontent.com/solariarising/david-deane-haskell/main/public/rosetta/tommytune/human.txt",
           "mime_type": "text/plain",
-          "bytes": 12686,
-          "sha256": "10c6d88c7891b78ec41877be8025cb8c9f242af281881cb14af401c99c534c05",
-          "approx_tokens": 3108
+          "bytes": 12562,
+          "sha256": "12958d92a0fc1035672bb73a29dd21c3a5ef3977bfaa267ceaf56a24ccc094e3",
+          "approx_tokens": 3077
         },
         "epub": {
           "url": "https://daviddeanehaskell.com/rosetta/tommytune/Tommytune_3rd_Edition_APRIL_2026.epub",
@@ -155,17 +155,17 @@
           "url": "https://daviddeanehaskell.com/rosetta/the-resonants/sample-ch12.html",
           "raw_mirror_url": "https://raw.githubusercontent.com/solariarising/david-deane-haskell/main/public/rosetta/the-resonants/sample-ch12.html",
           "mime_type": "text/html",
-          "bytes": 7558,
-          "sha256": "1adc6290b3c8d30ec7a7545f039bd01697121876f976d44732ce4762b106fa1e",
-          "approx_tokens": 1884
+          "bytes": 7498,
+          "sha256": "7b7f1da0c094e1295e239d17eb21a76d2e41ae71ee92347387d156e86341abf3",
+          "approx_tokens": 1868
         },
         "human_txt": {
           "url": "https://daviddeanehaskell.com/rosetta/the-resonants/sample-ch12.txt",
           "raw_mirror_url": "https://raw.githubusercontent.com/solariarising/david-deane-haskell/main/public/rosetta/the-resonants/sample-ch12.txt",
           "mime_type": "text/plain",
-          "bytes": 2286,
-          "sha256": "e55b1af5aa0ec8c35f2fc05252fcf5583da8a3f0ea5f75597c9c791d5359d69f",
-          "approx_tokens": 568
+          "bytes": 2269,
+          "sha256": "774a045f68cd2ada5fb83609631d882c131c2136865cf94626ff6c045531b975",
+          "approx_tokens": 564
         },
         "agent_briefing": {
           "url": "https://daviddeanehaskell.com/rosetta/the-resonants/sample-ch12.agent.md",
@@ -262,17 +262,17 @@
           "url": "https://daviddeanehaskell.com/rosetta/wounded-angels/sample-ch1-3.html",
           "raw_mirror_url": "https://raw.githubusercontent.com/solariarising/david-deane-haskell/main/public/rosetta/wounded-angels/sample-ch1-3.html",
           "mime_type": "text/html",
-          "bytes": 36819,
-          "sha256": "1326b750b3678e167f5cf64703b6128b09d7764372060b15f486ae790bb0c985",
-          "approx_tokens": 9057
+          "bytes": 36613,
+          "sha256": "64f01d3818c100dca88d617ac2c8a5536e45fb5e91da5a211b6a79453c6f5298",
+          "approx_tokens": 9006
         },
         "human_txt": {
           "url": "https://daviddeanehaskell.com/rosetta/wounded-angels/sample-ch1-3.txt",
           "raw_mirror_url": "https://raw.githubusercontent.com/solariarising/david-deane-haskell/main/public/rosetta/wounded-angels/sample-ch1-3.txt",
           "mime_type": "text/plain",
-          "bytes": 29378,
-          "sha256": "0e6b765b67c8a596d37d22fa7f7b3f4f4ff6142ab616c282afcccb5f4ac77a6e",
-          "approx_tokens": 7202
+          "bytes": 29097,
+          "sha256": "353097040e459a41631ad065b72f3d7b46d88e960a3d72f30b17362316bda4a1",
+          "approx_tokens": 7132
         },
         "agent_briefing": {
           "url": "https://daviddeanehaskell.com/rosetta/wounded-angels/sample-ch1-3.agent.md",
