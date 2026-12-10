@@ -127,7 +127,10 @@ export const getSeoForPath = (pathname: string) => {
   return {
     ...baseSeo,
     canonicalPath,
-    canonicalUrl: canonicalPath === "/" ? `${SITE_URL}/` : `${SITE_URL}${canonicalPath}`,
+    // Cloudflare Pages serves prerendered directory routes with a trailing slash.
+    canonicalUrl: canonicalPath === "/" || canonicalPath === "/404"
+      ? toAbsoluteUrl(canonicalPath)
+      : toAbsoluteUrl(`${canonicalPath}/`),
     imageUrl: toAbsoluteUrl(baseSeo.image),
     robots: baseSeo.robots ?? DEFAULT_ROBOTS,
   };

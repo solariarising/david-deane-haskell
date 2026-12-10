@@ -1,7 +1,7 @@
-import { useEffect } from "react";
-import { Link, useLocation } from "react-router-dom";
+import { Link } from "react-router-dom";
 import { Mail, ExternalLink } from "lucide-react";
 import PageLayout from "@/components/PageLayout";
+import { useFragmentScroll } from "@/hooks/use-fragment-scroll";
 import profile from "@/assets/profile.webp";
 import { trackCtaClick } from "@/lib/analytics";
 import { EXTERNAL_LINKS, SITE_EMAIL } from "@/siteConfig";
@@ -10,16 +10,7 @@ const DRUMMING_EPISODE_URL = "https://www.youtube.com/watch?v=HBKQhGXTzT4";
 const DRUMMING_EPISODE_EMBED = "https://www.youtube-nocookie.com/embed/HBKQhGXTzT4";
 
 const About = () => {
-  const { hash } = useLocation();
-
-  useEffect(() => {
-    if (hash) {
-      const el = document.querySelector(hash);
-      if (el) {
-        setTimeout(() => el.scrollIntoView({ behavior: "smooth" }), 100);
-      }
-    }
-  }, [hash]);
+  useFragmentScroll();
 
   return (
   <PageLayout>

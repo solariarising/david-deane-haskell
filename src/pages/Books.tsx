@@ -1,6 +1,6 @@
-import { useEffect } from "react";
-import { Link, useLocation } from "react-router-dom";
+import { Link } from "react-router-dom";
 import PageLayout from "@/components/PageLayout";
+import { useFragmentScroll } from "@/hooks/use-fragment-scroll";
 import FreeFictionPopup from "@/components/FreeFictionPopup";
 import fictionBooks from "@/assets/fiction-books.webp";
 import solarianHero from "@/assets/solarian-deep-hero.webp";
@@ -62,16 +62,7 @@ const BookCard = ({
 );
 
 const Books = () => {
-  const { hash } = useLocation();
-
-  useEffect(() => {
-    if (hash) {
-      const el = document.querySelector(hash);
-      if (el) {
-        setTimeout(() => el.scrollIntoView({ behavior: "smooth" }), 100);
-      }
-    }
-  }, [hash]);
+  useFragmentScroll();
 
   return (
   <PageLayout>
