@@ -1,6 +1,6 @@
+import { editionNodes, seriesNodes, workNodes } from "./bookCatalog";
 import {
   AI_SUMMARY_PATH,
-  EXTERNAL_LINKS,
   SAME_AS_LINKS,
   SITE_DESCRIPTION,
   SITE_DISAMBIGUATION,
@@ -202,111 +202,20 @@ const buildGraph = (pathname: string) => {
         }
       : null;
 
-  const solarianDeep = {
-    "@type": "Book",
-    "@id": `${SITE_URL}/books#the-solarian-deep`,
-    name: "The Solarian Deep",
-    url: EXTERNAL_LINKS.solarianDeepAmazon,
-    author: {
-      "@id": personId,
-    },
-    inLanguage: SITE_LANGUAGE,
-    genre: ["Science Fiction", "Technothriller"],
-    isbn: "9798258917720",
-    description:
-      "An oceanpunk first-contact story: a hidden underwater civilization, and the friendship and adventure of the people who find it.",
+  const catalogWork = (name: string) => {
+    const node = workNodes.find((work) => work.name === name);
+
+    if (!node) throw new Error(`Expected catalog work: ${name}`);
+    return node;
   };
 
-  const woundedAngels = {
-    "@type": "Book",
-    "@id": `${SITE_URL}/books#wounded-angels`,
-    name: "Wounded Angels",
-    url: EXTERNAL_LINKS.woundedAngels,
-    author: {
-      "@id": personId,
-    },
-    inLanguage: SITE_LANGUAGE,
-    genre: ["Memoir", "Nonfiction"],
-    isbn: "9798266454729",
-    description:
-      "In this raw, unfolding transformation, David introduces the many facets of himself—those inner child figures suppressed for years—and how they healed each other in real-time. This is the truth behind the fiction.",
-  };
-
-  const tommytune = {
-    "@type": "ShortStory",
-    "@id": `${SITE_URL}/vault#tommytune`,
-    name: "Tommytune",
-    url: EXTERNAL_LINKS.freeFiction,
-    author: {
-      "@id": personId,
-    },
-    inLanguage: SITE_LANGUAGE,
-    genre: ["Short Story", "Science Fiction"],
-    isAccessibleForFree: true,
-    description:
-      "A Resona Series short story. A glimpse into the world of The Vibrants—where music, memory, and identity collide in unexpected ways.",
-  };
-
-  const emergence = {
-    "@type": "Book",
-    "@id": `${SITE_URL}/vault#emergence`,
-    name: "Emergence",
-    url: EXTERNAL_LINKS.emergence,
-    author: {
-      "@id": personId,
-    },
-    inLanguage: SITE_LANGUAGE,
-    genre: ["Science Fiction"],
-    isAccessibleForFree: true,
-    isbn: "9781792191640",
-    description:
-      "In the gleaming city of Tera-Prime, the future has just been cancelled. Alixs uncovers a 'kill switch' designed to wipe his people from existence. Marked for death, he must run into the shadows of the underground to expose the dangerous truth.",
-  };
-
-  const goldClub = {
-    "@type": "Book",
-    "@id": `${SITE_URL}/books#the-gold-club`,
-    name: "The Gold Club",
-    url: EXTERNAL_LINKS.goldClub,
-    author: {
-      "@id": personId,
-    },
-    inLanguage: SITE_LANGUAGE,
-    genre: ["Techno-Thriller", "Satire"],
-    isbn: "9781518832031",
-    description:
-      "He found a loophole in the world's biggest corporate wallet. Now they want their change. Buried in the Sahara warehouse, Ted starts a multimillion-dollar shadow operation right under the nose of management.",
-  };
-
-  const darkAlignment = {
-    "@type": "Book",
-    "@id": `${SITE_URL}/books#dark-alignment`,
-    name: "Dark Alignment",
-    url: EXTERNAL_LINKS.darkAlignment,
-    author: {
-      "@id": personId,
-    },
-    inLanguage: SITE_LANGUAGE,
-    genre: ["Technothriller"],
-    isbn: "9781986407694",
-    description:
-      "They erased his research. Then they erased him. Dean Eckert found a ghost in the atmospheric data—an anomaly that defies physics. Now he has to solve the most dangerous equation in history before the sky falls.",
-  };
-
-  const tooMuchInformation = {
-    "@type": "Book",
-    "@id": `${SITE_URL}/books#too-much-information`,
-    name: "Too Much Information",
-    url: EXTERNAL_LINKS.tooMuchInformation,
-    author: {
-      "@id": personId,
-    },
-    inLanguage: SITE_LANGUAGE,
-    genre: ["Technothriller"],
-    isbn: "9781517788322",
-    description:
-      "SecureSystems isn't just scanning for weapons. They're harvesting lives. Rob Folsom thought he was filing a simple lawsuit. Instead, he uncovered a data harvest that makes Big Brother look like an amateur.",
-  };
+  const solarianDeep = catalogWork("The Solarian Deep");
+  const woundedAngels = catalogWork("Wounded Angels");
+  const tommytune = catalogWork("Tommytune");
+  const emergence = catalogWork("Emergence");
+  const goldClub = catalogWork("The Gold Club");
+  const darkAlignment = catalogWork("Dark Alignment");
+  const tooMuchInformation = catalogWork("Too Much Information");
 
   const booksList = {
     "@type": "ItemList",
@@ -439,13 +348,9 @@ const buildGraph = (pathname: string) => {
         webpage,
         ...(breadcrumbList ? [breadcrumbList] : []),
         booksList,
-        solarianDeep,
-        woundedAngels,
-        emergence,
-        tommytune,
-        goldClub,
-        darkAlignment,
-        tooMuchInformation,
+        ...workNodes,
+        ...seriesNodes,
+        ...editionNodes,
       ],
     };
   }

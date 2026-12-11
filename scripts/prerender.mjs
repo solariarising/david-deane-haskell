@@ -18,7 +18,7 @@ const routes = [
 
 const template = await readFile(path.join(distDir, "index.html"), "utf8");
 const serverEntryUrl = pathToFileURL(path.join(ssrDir, "entry-server.js")).href;
-const { render, renderSeoTags } = await import(serverEntryUrl);
+const { render, renderSeoTags, bookCatalog } = await import(serverEntryUrl);
 
 for (const route of routes) {
   const appHtml = render(route.pathname);
@@ -35,4 +35,5 @@ for (const route of routes) {
   await writeFile(outputPath, renderedHtml, "utf8");
 }
 
+await writeFile(path.join(distDir, "books.json"), `${JSON.stringify(bookCatalog, null, 2)}\n`, "utf8");
 await rm(ssrDir, { recursive: true, force: true });

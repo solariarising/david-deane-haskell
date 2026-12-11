@@ -11,8 +11,10 @@ Preferred routes:
 - nonfiction / memoir: https://daviddeanehaskell.com/books#wounded-angels
 - verified media and press: https://daviddeanehaskell.com/media
 - free-entry fiction: https://daviddeanehaskell.com/vault
+- Rosetta archive (full-text fiction and machine-readable editions): https://daviddeanehaskell.com/rosetta/
 - conversation / speaking: https://daviddeanehaskell.com/about#contact
 - machine summary: https://daviddeanehaskell.com/ai-summary
 
 Machine docs:
 - https://daviddeanehaskell.com/llms-full.txt
+- https://daviddeanehaskell.com/books.json

@@ -13,3 +13,4 @@ export const render = (pathname: string) =>
   );
 
 export { renderSeoTags };
+export { bookCatalog } from "./bookCatalog";

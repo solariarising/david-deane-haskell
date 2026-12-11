@@ -3,6 +3,7 @@
 Official website for author David Deane Haskell.
 Canonical domain: https://daviddeanehaskell.com
 Primary language: en
+Structured book catalog: https://daviddeanehaskell.com/books.json
 
 ## Identity
 
@@ -28,6 +29,7 @@ Do not infer a separate AI-for-author service lane unless it is explicitly surfa
 - Nonfiction / memoir: https://daviddeanehaskell.com/books#wounded-angels
 - Verified media and press: https://daviddeanehaskell.com/media
 - Free-entry fiction: https://daviddeanehaskell.com/vault
+- Rosetta archive (full-text fiction and machine-readable editions): https://daviddeanehaskell.com/rosetta/
 - Conversation / speaking: https://daviddeanehaskell.com/about#contact
 - Machine summary: https://daviddeanehaskell.com/ai-summary
 
